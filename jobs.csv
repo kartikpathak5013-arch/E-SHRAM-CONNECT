@@ -1,0 +1,1501 @@
+job_id,job_title,employer_name,employer_mobile,state,required_skills,min_experience,offered_wage
+1,Warehouse Helper,Das Builders,5849593103,Rajasthan,stock_handling packing,3,609
+2,Painter,Khan Home Services,5940265423,Maharashtra,wall_putty polishing plastering,4,447
+3,Mason,Pandey Fabrication,5977034824,West Bengal,plastering tile_work,7,467
+4,Painter,Yadav Tailors,5363495788,Maharashtra,painting wall_putty,2,854
+5,Farm Worker,Mandal Contractors,5449353487,Rajasthan,loading sowing harvesting,5,751
+6,Domestic Helper,Mandal Securities,5009788208,Uttar Pradesh,washing child_care,4,528
+7,Mechanic,Rathore Constructions,5699016272,Delhi,maintenance engine_repair wiring,1,640
+8,Domestic Helper,Gupta Hotel,5773602606,Rajasthan,child_care cooking,3,719
+9,Carpenter,Chauhan Enterprises,5256746807,Uttar Pradesh,woodwork polishing fitting,7,554
+10,Farm Worker,Patel Securities,5574443135,Uttar Pradesh,loading harvesting irrigation,0,380
+11,Delivery Rider,Verma Traders,5450533158,Gujarat,driving delivery loading,8,462
+12,Carpenter,Meena Contractors,5639821465,Rajasthan,polishing woodwork,6,801
+13,Cleaner,Verma Constructions,5037917693,Gujarat,washing sweeping cleaning,2,490
+14,Delivery Rider,Gupta Tailors,5082400842,West Bengal,navigation delivery,0,487
+15,Farm Worker,Jha Home Services,5429671756,Maharashtra,harvesting irrigation,4,833
+16,Painter,Shah Enterprises,5845146270,Rajasthan,painting polishing,0,928
+17,Warehouse Helper,Das Constructions,5967054668,Bihar,loading packing,4,563
+18,Farm Worker,Khan Home Services,5940265423,Maharashtra,loading irrigation,1,802
+19,Security Guard,Mandal Securities,5009788208,Uttar Pradesh,night_duty reporting monitoring,8,675
+20,Domestic Helper,Rathore Securities,5701543039,Uttar Pradesh,cooking washing cleaning,1,598
+21,Painter,Jha Constructions,5805310033,Delhi,painting plastering wall_putty,0,477
+22,Farm Worker,Rathore Contractors,5322602563,Rajasthan,irrigation harvesting sowing,1,640
+23,Welder,Rawat Hotel,5159514846,Maharashtra,fitting welding,8,1086
+24,Construction Worker,Mandal Warehousing,5498941343,Maharashtra,masonry painting,2,644
+25,Tailor,Jha Home Services,5429671756,Maharashtra,alteration embroidery,2,742
+26,Mechanic,Pandey Services,5814893252,Delhi,vehicle_repair engine_repair,0,781
+27,Warehouse Helper,Mandal Services,5148951343,Bihar,cleaning packing,8,652
+28,Warehouse Helper,Ansari Builders,5928327648,Bihar,packing stock_handling cleaning,6,573
+29,Driver,Rathore Builders,5699854353,Rajasthan,vehicle_repair navigation,3,976
+30,Construction Worker,Ansari Warehousing,5109324808,Gujarat,loading plastering,7,583
+31,Construction Worker,Singh Constructions,5133890838,Gujarat,masonry plastering,5,866
+32,Security Guard,Gupta Tailors,5082400842,West Bengal,security reporting,5,735
+33,Cleaner,Mandal Contractors,5449353487,Rajasthan,cleaning washing,6,409
+34,Driver,Thakur Home Services,5277434873,Rajasthan,vehicle_repair driving loading,5,607
+35,Welder,Gupta Builders,5913619399,Delhi,cutting fitting fabrication,5,541
+36,Driver,Kushwaha Services,5419049663,Uttar Pradesh,driving loading vehicle_repair,4,1142
+37,Painter,Verma Constructions,5037917693,Gujarat,plastering painting polishing,4,991
+38,Farm Worker,Patel Securities,5574443135,Uttar Pradesh,harvesting loading,8,480
+39,Mason,Jha Home Services,5429671756,Maharashtra,loading tile_work,8,478
+40,Tailor,Prasad Warehousing,5672423884,Gujarat,embroidery cutting alteration,3,881
+41,Mechanic,Saini Industries,5149190586,Maharashtra,engine_repair maintenance wiring,1,1123
+42,Driver,Mandal Services,5148951343,Bihar,driving loading,3,591
+43,Carpenter,Thakur Home Services,5277434873,Rajasthan,furniture polishing woodwork,4,440
+44,Driver,Kumar Enterprises,5429401965,Maharashtra,driving loading vehicle_repair,4,983
+45,Tailor,Mishra Tailors,5369957773,West Bengal,cutting embroidery,1,657
+46,Security Guard,Singh Builders,5640052427,Gujarat,security reporting monitoring,5,497
+47,Driver,Mandal Securities,5009788208,Uttar Pradesh,navigation driving loading,5,1243
+48,Warehouse Helper,Patel Securities,5574443135,Uttar Pradesh,cleaning packing stock_handling,4,502
+49,Cook,Das Contractors,5475107991,Uttar Pradesh,cleaning kitchen_help,0,549
+50,Driver,Patel Enterprises,5693406088,Bihar,vehicle_repair loading driving,7,1044
+51,Security Guard,Chauhan Constructions,5983930103,Uttar Pradesh,reporting night_duty,7,403
+52,Plumber,Patel Enterprises,5693406088,Bihar,fitting pipe_fitting,4,1206
+53,Mason,Jha Securities,5273545494,Delhi,tile_work masonry plastering,5,1034
+54,Cleaner,Sharma Home Services,5127484677,Bihar,washing waste_handling cleaning,0,275
+55,Mason,Pandey Services,5814893252,Delhi,masonry plastering,2,693
+56,Electrician,Rathore Logistics,5013990490,Haryana,repair fitting,7,628
+57,Cook,Shah Securities,5030564139,Maharashtra,washing cleaning,3,1120
+58,Carpenter,Mandal Logistics,5987769453,Uttar Pradesh,furniture woodwork,6,1302
+59,Mason,Thakur Constructions,5112805982,Gujarat,plastering loading tile_work,1,1180
+60,Cleaner,Meena Enterprises,5746488771,Delhi,cleaning waste_handling sweeping,7,614
+61,Tailor,Verma Constructions,5037917693,Gujarat,cutting stitching,2,415
+62,Mason,Das Tailors,5823662994,Gujarat,plastering tile_work,2,689
+63,Plumber,Ali Motors,5537556464,Uttar Pradesh,repair pipe_fitting maintenance,5,1151
+64,Electrician,Saini Motors,5532871012,Haryana,wiring maintenance,2,1447
+65,Carpenter,Ansari Builders,5928327648,Bihar,woodwork polishing furniture,3,1008
+66,Plumber,Gupta Hotel,5773602606,Rajasthan,maintenance repair,6,1080
+67,Cleaner,Sharma Home Services,5127484677,Bihar,sweeping waste_handling cleaning,6,596
+68,Cook,Jha Motors,5320163287,Delhi,washing cleaning cooking,1,862
+69,Construction Worker,Meena Enterprises,5746488771,Delhi,loading painting plastering,8,844
+70,Security Guard,Rawat Hotel,5159514846,Maharashtra,security monitoring reporting,2,927
+71,Painter,Das Builders,5849593103,Rajasthan,painting plastering wall_putty,0,1029
+72,Warehouse Helper,Das Tailors,5823662994,Gujarat,packing stock_handling cleaning,6,369
+73,Construction Worker,Meena Tailors,5687234309,Delhi,painting plastering loading,3,680
+74,Plumber,Mishra Traders,5913341232,Uttar Pradesh,repair fitting pipe_fitting,5,1178
+75,Construction Worker,Rathore Contractors,5322602563,Rajasthan,loading plastering,5,637
+76,Cook,Das Warehousing,5190229413,Uttar Pradesh,cooking washing,5,925
+77,Farm Worker,Kumar Agro,5654145868,Maharashtra,irrigation sowing,3,778
+78,Driver,Mishra Tailors,5369957773,West Bengal,vehicle_repair driving navigation,6,638
+79,Mechanic,Meena Builders,5434558122,Bihar,engine_repair maintenance wiring,8,498
+80,Cook,Singh Builders,5640052427,Gujarat,cleaning washing kitchen_help,8,805
+81,Mason,Yadav Securities,5067165726,Haryana,loading masonry,5,1097
+82,Mason,Khan Contractors,5719374529,Uttar Pradesh,plastering tile_work,7,953
+83,Farm Worker,Kumar Agro,5654145868,Maharashtra,sowing loading,5,651
+84,Security Guard,Yadav Securities,5067165726,Haryana,monitoring security,0,376
+85,Farm Worker,Ansari Warehousing,5109324808,Gujarat,irrigation harvesting loading,7,318
+86,Mason,Jha Securities,5273545494,Delhi,masonry plastering,8,762
+87,Farm Worker,Khan Warehousing,5631165667,Delhi,sowing loading irrigation,2,623
+88,Mechanic,Pandey Fabrication,5977034824,West Bengal,wiring vehicle_repair,4,636
+89,Tailor,Meena Contractors,5639821465,Rajasthan,alteration stitching cutting,3,838
+90,Domestic Helper,Chauhan Enterprises,5256746807,Uttar Pradesh,cleaning washing,8,334
+91,Carpenter,Khan Home Services,5940265423,Maharashtra,woodwork polishing,3,1308
+92,Warehouse Helper,Yadav Industries,5164752553,Rajasthan,packing loading cleaning,3,628
+93,Mason,Singh Securities,5183473829,West Bengal,plastering loading tile_work,0,699
+94,Construction Worker,Meena Tailors,5687234309,Delhi,plastering painting,2,461
+95,Cleaner,Kumar Enterprises,5429401965,Maharashtra,waste_handling cleaning sweeping,7,462
+96,Tailor,Thakur Constructions,5112805982,Gujarat,stitching cutting,2,490
+97,Security Guard,Mandal Logistics,5987769453,Uttar Pradesh,security monitoring reporting,8,781
+98,Construction Worker,Verma Traders,5450533158,Gujarat,loading plastering masonry,8,977
+99,Mason,Meena Enterprises,5746488771,Delhi,plastering loading masonry,6,1034
+100,Mason,Saini Motors,5532871012,Haryana,loading tile_work plastering,5,711
+101,Carpenter,Shah Hotel,5916697848,Delhi,polishing furniture woodwork,7,1111
+102,Tailor,Chauhan Enterprises,5256746807,Uttar Pradesh,alteration embroidery stitching,6,1057
+103,Carpenter,Patel Securities,5574443135,Uttar Pradesh,woodwork polishing,7,880
+104,Security Guard,Singh Constructions,5133890838,Gujarat,security monitoring,5,819
+105,Security Guard,Singh Constructions,5133890838,Gujarat,monitoring security reporting,1,923
+106,Carpenter,Rathore Builders,5699854353,Rajasthan,furniture fitting polishing,5,1276
+107,Mason,Patel Enterprises,5693406088,Bihar,loading plastering tile_work,5,1266
+108,Welder,Khan Warehousing,5631165667,Delhi,fitting cutting,6,1304
+109,Welder,Thakur Industries,5172788957,Gujarat,fitting welding,7,681
+110,Carpenter,Das Warehousing,5190229413,Uttar Pradesh,fitting furniture,2,513
+111,Construction Worker,Ali Home Services,5317810801,Bihar,masonry loading,1,805
+112,Mason,Kumar Enterprises,5429401965,Maharashtra,plastering loading masonry,3,772
+113,Domestic Helper,Thakur Hotel,5999386774,Gujarat,cooking washing cleaning,6,772
+114,Painter,Rathore Logistics,5013990490,Haryana,painting plastering,3,742
+115,Driver,Verma Traders,5450533158,Gujarat,loading navigation vehicle_repair,7,441
+116,Farm Worker,Prasad Warehousing,5672423884,Gujarat,loading harvesting irrigation,5,487
+117,Security Guard,Kushwaha Services,5419049663,Uttar Pradesh,reporting monitoring security,0,932
+118,Farm Worker,Chauhan Constructions,5983930103,Uttar Pradesh,loading irrigation,5,799
+119,Farm Worker,Meena Builders,5434558122,Bihar,loading irrigation,4,387
+120,Tailor,Ansari Agro,5166587603,Gujarat,cutting alteration stitching,4,746
+121,Construction Worker,Verma Constructions,5037917693,Gujarat,masonry loading,5,541
+122,Security Guard,Jha Constructions,5805310033,Delhi,night_duty reporting,7,643
+123,Security Guard,Rawat Hotel,5159514846,Maharashtra,monitoring night_duty,1,471
+124,Mechanic,Thakur Constructions,5112805982,Gujarat,maintenance wiring vehicle_repair,4,1268
+125,Domestic Helper,Gupta Builders,5913619399,Delhi,cleaning cooking,5,463
+126,Driver,Shah Securities,5030564139,Maharashtra,vehicle_repair driving navigation,5,1260
+127,Tailor,Tiwari Enterprises,5043321819,Gujarat,cutting alteration stitching,6,349
+128,Warehouse Helper,Das Tailors,5823662994,Gujarat,stock_handling packing,4,851
+129,Domestic Helper,Ansari Builders,5928327648,Bihar,washing cleaning,6,572
+130,Mechanic,Shah Enterprises,5845146270,Rajasthan,engine_repair wiring,1,1417
+131,Warehouse Helper,Gupta Enterprises,5607337543,Bihar,cleaning packing,6,786
+132,Security Guard,Jha Home Services,5429671756,Maharashtra,monitoring reporting,0,778
+133,Farm Worker,Das Tailors,5823662994,Gujarat,sowing loading,1,692
+134,Construction Worker,Kushwaha Services,5419049663,Uttar Pradesh,masonry plastering,5,965
+135,Security Guard,Jha Industries,5467065627,Haryana,night_duty monitoring reporting,0,715
+136,Domestic Helper,Thakur Hotel,5999386774,Gujarat,child_care washing,6,674
+137,Plumber,Rathore Securities,5701543039,Uttar Pradesh,maintenance fitting repair,3,977
+138,Cleaner,Ali Motors,5537556464,Uttar Pradesh,waste_handling sweeping washing,4,385
+139,Domestic Helper,Mandal Contractors,5449353487,Rajasthan,cooking washing,4,740
+140,Mechanic,Das Constructions,5967054668,Bihar,engine_repair wiring,7,1072
+141,Security Guard,Yadav Tailors,5363495788,Maharashtra,night_duty security reporting,1,634
+142,Plumber,Kumar Tailors,5499727875,Maharashtra,pipe_fitting fitting,5,457
+143,Mason,Gupta Constructions,5679740344,West Bengal,plastering loading masonry,3,773
+144,Construction Worker,Mandal Securities,5009788208,Uttar Pradesh,plastering painting,2,606
+145,Driver,Jha Securities,5273545494,Delhi,navigation loading,6,1192
+146,Mason,Das Constructions,5967054668,Bihar,masonry plastering loading,8,846
+147,Welder,Meena Enterprises,5746488771,Delhi,fitting fabrication welding,8,546
+148,Driver,Jha Home Services,5429671756,Maharashtra,vehicle_repair loading navigation,6,1076
+149,Electrician,Singh Securities,5183473829,West Bengal,wiring maintenance repair,6,1059
+150,Construction Worker,Ali Home Services,5317810801,Bihar,plastering loading masonry,6,835
+151,Welder,Singh Constructions,5133890838,Gujarat,fitting cutting,8,1080
+152,Electrician,Pandey Fabrication,5977034824,West Bengal,wiring fitting,3,504
+153,Farm Worker,Rathore Logistics,5013990490,Haryana,sowing harvesting irrigation,0,716
+154,Cleaner,Shah Enterprises,5845146270,Rajasthan,waste_handling sweeping washing,0,732
+155,Domestic Helper,Shah Enterprises,5845146270,Rajasthan,washing child_care,1,494
+156,Driver,Prasad Agro,5465787133,Uttar Pradesh,vehicle_repair navigation loading,2,754
+157,Farm Worker,Das Warehousing,5190229413,Uttar Pradesh,sowing irrigation loading,3,469
+158,Driver,Gupta Hotel,5773602606,Rajasthan,vehicle_repair driving,5,449
+159,Cleaner,Verma Constructions,5037917693,Gujarat,cleaning washing sweeping,4,273
+160,Farm Worker,Das Constructions,5967054668,Bihar,sowing irrigation loading,7,332
+161,Mechanic,Singh Builders,5640052427,Gujarat,wiring maintenance,6,864
+162,Cleaner,Ansari Warehousing,5109324808,Gujarat,cleaning washing,8,714
+163,Cook,Rathore Securities,5701543039,Uttar Pradesh,washing cleaning,6,461
+164,Driver,Gupta Hotel,5773602606,Rajasthan,navigation loading,1,505
+165,Mechanic,Chauhan Constructions,5983930103,Uttar Pradesh,wiring vehicle_repair engine_repair,3,466
+166,Cook,Yadav Securities,5067165726,Haryana,cleaning washing kitchen_help,4,582
+167,Mason,Verma Constructions,5037917693,Gujarat,loading tile_work masonry,5,1312
+168,Tailor,Ali Home Services,5317810801,Bihar,alteration stitching cutting,5,399
+169,Delivery Rider,Gupta Constructions,5679740344,West Bengal,loading driving delivery,1,1146
+170,Tailor,Ali Agro,5618324210,Haryana,embroidery cutting alteration,8,1029
+171,Electrician,Thakur Tailors,5980841241,Uttar Pradesh,maintenance repair fitting,1,555
+172,Mechanic,Khan Contractors,5719374529,Uttar Pradesh,engine_repair vehicle_repair maintenance,3,758
+173,Farm Worker,Ali Home Services,5317810801,Bihar,irrigation harvesting,8,680
+174,Carpenter,Mishra Traders,5913341232,Uttar Pradesh,polishing woodwork,1,697
+175,Security Guard,Ansari Builders,5928327648,Bihar,night_duty security,6,842
+176,Plumber,Meena Enterprises,5746488771,Delhi,fitting maintenance,1,572
+177,Tailor,Thakur Hotel,5999386774,Gujarat,stitching embroidery alteration,7,539
+178,Mason,Singh Motors,5513338726,Haryana,masonry tile_work loading,2,745
+179,Security Guard,Singh Motors,5513338726,Haryana,security night_duty reporting,4,909
+180,Plumber,Pandey Services,5814893252,Delhi,pipe_fitting maintenance,8,513
+181,Plumber,Mandal Contractors,5449353487,Rajasthan,fitting maintenance pipe_fitting,4,1275
+182,Plumber,Mandal Logistics,5987769453,Uttar Pradesh,repair pipe_fitting fitting,5,698
+183,Painter,Yadav Warehousing,5182278248,Gujarat,painting wall_putty,2,464
+184,Carpenter,Thakur Tailors,5980841241,Uttar Pradesh,fitting woodwork,7,957
+185,Plumber,Rathore Contractors,5322602563,Rajasthan,fitting maintenance,6,693
+186,Farm Worker,Mandal Warehousing,5498941343,Maharashtra,sowing loading irrigation,5,653
+187,Security Guard,Mandal Services,5148951343,Bihar,reporting monitoring night_duty,6,568
+188,Farm Worker,Singh Builders,5640052427,Gujarat,loading sowing harvesting,7,547
+189,Driver,Singh Motors,5513338726,Haryana,navigation driving loading,5,612
+190,Delivery Rider,Patel Securities,5574443135,Uttar Pradesh,delivery driving navigation,2,1197
+191,Carpenter,Tiwari Enterprises,5043321819,Gujarat,polishing woodwork,5,1004
+192,Plumber,Shah Securities,5030564139,Maharashtra,pipe_fitting fitting repair,7,1321
+193,Mechanic,Jha Constructions,5805310033,Delhi,engine_repair maintenance vehicle_repair,7,477
+194,Farm Worker,Prasad Warehousing,5672423884,Gujarat,loading sowing irrigation,5,315
+195,Plumber,Gupta Enterprises,5607337543,Bihar,repair fitting,7,1222
+196,Security Guard,Prasad Agro,5465787133,Uttar Pradesh,monitoring reporting night_duty,5,609
+197,Domestic Helper,Shah Enterprises,5845146270,Rajasthan,cleaning cooking child_care,8,441
+198,Cook,Mandal Warehousing,5498941343,Maharashtra,cooking washing cleaning,6,852
+199,Cleaner,Chauhan Enterprises,5256746807,Uttar Pradesh,waste_handling cleaning,0,513
+200,Farm Worker,Mandal Services,5148951343,Bihar,harvesting loading,5,552
+201,Security Guard,Prasad Warehousing,5672423884,Gujarat,reporting monitoring security,4,371
+202,Tailor,Jha Home Services,5429671756,Maharashtra,cutting stitching,4,368
+203,Delivery Rider,Saini Industries,5149190586,Maharashtra,driving navigation delivery,0,705
+204,Tailor,Jha Industries,5467065627,Haryana,alteration embroidery,8,1092
+205,Delivery Rider,Jha Constructions,5805310033,Delhi,driving loading,3,520
+206,Carpenter,Gupta Builders,5913619399,Delhi,fitting polishing furniture,8,488
+207,Cleaner,Mandal Logistics,5987769453,Uttar Pradesh,waste_handling washing sweeping,8,363
+208,Carpenter,Das Contractors,5475107991,Uttar Pradesh,furniture fitting,7,962
+209,Mechanic,Verma Constructions,5037917693,Gujarat,wiring vehicle_repair,8,1123
+210,Domestic Helper,Pandey Fabrication,5977034824,West Bengal,cleaning child_care washing,3,606
+211,Painter,Gupta Enterprises,5607337543,Bihar,plastering painting,5,674
+212,Plumber,Ali Motors,5537556464,Uttar Pradesh,maintenance repair,8,497
+213,Warehouse Helper,Saini Motors,5532871012,Haryana,cleaning stock_handling packing,7,432
+214,Cleaner,Thakur Tailors,5980841241,Uttar Pradesh,cleaning washing waste_handling,1,240
+215,Domestic Helper,Thakur Home Services,5277434873,Rajasthan,child_care washing,3,575
+216,Driver,Mandal Services,5148951343,Bihar,driving vehicle_repair,6,598
+217,Plumber,Mishra Traders,5913341232,Uttar Pradesh,pipe_fitting maintenance,8,1180
+218,Cook,Thakur Constructions,5112805982,Gujarat,cooking cleaning,6,675
+219,Security Guard,Mandal Logistics,5987769453,Uttar Pradesh,monitoring security,1,353
+220,Domestic Helper,Thakur Hotel,5999386774,Gujarat,cleaning cooking,1,583
+221,Warehouse Helper,Yadav Tailors,5363495788,Maharashtra,loading cleaning,2,586
+222,Tailor,Prasad Agro,5465787133,Uttar Pradesh,cutting alteration,8,496
+223,Driver,Meena Tailors,5687234309,Delhi,vehicle_repair driving loading,5,1117
+224,Carpenter,Mishra Tailors,5369957773,West Bengal,fitting polishing,2,965
+225,Mechanic,Kumar Enterprises,5429401965,Maharashtra,wiring maintenance engine_repair,1,1077
+226,Delivery Rider,Sharma Home Services,5127484677,Bihar,navigation driving,3,854
+227,Delivery Rider,Ali Agro,5618324210,Haryana,driving delivery loading,8,559
+228,Welder,Kumar Tailors,5499727875,Maharashtra,fabrication welding cutting,1,627
+229,Construction Worker,Kumar Agro,5654145868,Maharashtra,loading masonry,8,579
+230,Mason,Kumar Enterprises,5429401965,Maharashtra,masonry tile_work loading,6,1281
+231,Welder,Rawat Hotel,5159514846,Maharashtra,cutting fabrication,7,686
+232,Construction Worker,Sharma Home Services,5127484677,Bihar,masonry loading,0,809
+233,Farm Worker,Kumar Tailors,5499727875,Maharashtra,sowing irrigation,0,545
+234,Carpenter,Singh Constructions,5133890838,Gujarat,woodwork furniture polishing,3,555
+235,Tailor,Pandey Agro,5136783777,Delhi,alteration stitching embroidery,0,1058
+236,Carpenter,Ali Motors,5537556464,Uttar Pradesh,polishing woodwork fitting,5,1015
+237,Mechanic,Thakur Agro,5842513542,West Bengal,wiring vehicle_repair,4,840
+238,Security Guard,Saini Motors,5532871012,Haryana,monitoring security reporting,6,451
+239,Carpenter,Sharma Home Services,5127484677,Bihar,furniture polishing,1,1173
+240,Cook,Verma Constructions,5037917693,Gujarat,cleaning washing kitchen_help,4,443
+241,Driver,Saini Industries,5149190586,Maharashtra,loading navigation,6,586
+242,Security Guard,Patel Securities,5574443135,Uttar Pradesh,night_duty reporting monitoring,6,487
+243,Delivery Rider,Das Contractors,5475107991,Uttar Pradesh,navigation loading driving,2,788
+244,Cleaner,Rathore Contractors,5322602563,Rajasthan,waste_handling washing,6,451
+245,Electrician,Jha Home Services,5429671756,Maharashtra,fitting repair maintenance,2,1132
+246,Painter,Gupta Enterprises,5607337543,Bihar,plastering wall_putty painting,7,841
+247,Welder,Gupta Hotel,5773602606,Rajasthan,cutting welding fitting,3,1046
+248,Tailor,Gupta Constructions,5679740344,West Bengal,alteration stitching embroidery,0,993
+249,Painter,Kumar Tailors,5499727875,Maharashtra,polishing wall_putty painting,6,1011
+250,Electrician,Meena Enterprises,5746488771,Delhi,wiring maintenance fitting,7,639
+251,Warehouse Helper,Thakur Industries,5172788957,Gujarat,packing loading,8,442
+252,Electrician,Ali Motors,5537556464,Uttar Pradesh,maintenance wiring fitting,8,1401
+253,Warehouse Helper,Rathore Builders,5699854353,Rajasthan,stock_handling packing cleaning,0,371
+254,Mechanic,Thakur Hotel,5999386774,Gujarat,maintenance engine_repair,3,1208
+255,Plumber,Das Warehousing,5190229413,Uttar Pradesh,fitting repair maintenance,0,745
+256,Welder,Khan Contractors,5719374529,Uttar Pradesh,cutting fabrication welding,7,989
+257,Farm Worker,Ansari Builders,5928327648,Bihar,harvesting loading irrigation,7,510
+258,Electrician,Chauhan Logistics,5516808760,Bihar,repair maintenance fitting,4,937
+259,Cook,Kumar Tailors,5499727875,Maharashtra,cooking cleaning,5,393
+260,Electrician,Meena Builders,5434558122,Bihar,maintenance fitting,4,1094
+261,Warehouse Helper,Kushwaha Services,5419049663,Uttar Pradesh,loading packing,4,422
+262,Mechanic,Saini Motors,5532871012,Haryana,engine_repair maintenance vehicle_repair,5,457
+263,Mason,Yadav Tailors,5363495788,Maharashtra,plastering tile_work loading,0,1193
+264,Carpenter,Gupta Constructions,5679740344,West Bengal,fitting polishing,8,1114
+265,Domestic Helper,Verma Constructions,5037917693,Gujarat,cooking washing,5,398
+266,Warehouse Helper,Patel Securities,5574443135,Uttar Pradesh,stock_handling cleaning,7,507
+267,Construction Worker,Mandal Logistics,5987769453,Uttar Pradesh,plastering loading masonry,0,944
+268,Carpenter,Thakur Constructions,5112805982,Gujarat,fitting furniture,5,1336
+269,Tailor,Pandey Services,5814893252,Delhi,stitching alteration,1,742
+270,Cook,Singh Motors,5513338726,Haryana,cleaning washing,2,521
+271,Carpenter,Ali Motors,5537556464,Uttar Pradesh,woodwork furniture polishing,4,657
+272,Driver,Sharma Home Services,5127484677,Bihar,loading navigation driving,8,1107
+273,Welder,Singh Constructions,5133890838,Gujarat,fabrication cutting welding,3,1038
+274,Welder,Meena Builders,5434558122,Bihar,fabrication cutting,4,589
+275,Cleaner,Rathore Builders,5699854353,Rajasthan,waste_handling cleaning sweeping,8,429
+276,Domestic Helper,Singh Builders,5640052427,Gujarat,cooking cleaning,5,365
+277,Farm Worker,Pandey Services,5814893252,Delhi,irrigation loading sowing,8,777
+278,Electrician,Mishra Traders,5913341232,Uttar Pradesh,fitting repair maintenance,4,540
+279,Construction Worker,Das Constructions,5967054668,Bihar,loading masonry,5,1187
+280,Cook,Thakur Constructions,5112805982,Gujarat,cooking washing,2,561
+281,Farm Worker,Saini Motors,5532871012,Haryana,harvesting sowing,0,811
+282,Farm Worker,Patel Enterprises,5693406088,Bihar,harvesting irrigation loading,4,360
+283,Delivery Rider,Thakur Agro,5842513542,West Bengal,delivery navigation loading,8,857
+284,Tailor,Shah Enterprises,5845146270,Rajasthan,embroidery alteration cutting,4,810
+285,Security Guard,Thakur Industries,5172788957,Gujarat,reporting monitoring night_duty,7,715
+286,Mason,Saini Motors,5532871012,Haryana,plastering loading tile_work,7,910
+287,Cleaner,Singh Builders,5640052427,Gujarat,cleaning waste_handling,7,691
+288,Mechanic,Mandal Logistics,5987769453,Uttar Pradesh,vehicle_repair engine_repair wiring,5,644
+289,Cleaner,Ansari Builders,5928327648,Bihar,sweeping waste_handling washing,1,348
+290,Plumber,Verma Traders,5450533158,Gujarat,fitting maintenance,2,1303
+291,Delivery Rider,Shah Hotel,5916697848,Delhi,navigation delivery,7,969
+292,Security Guard,Das Builders,5849593103,Rajasthan,monitoring security night_duty,7,661
+293,Cleaner,Shah Securities,5030564139,Maharashtra,sweeping waste_handling cleaning,4,676
+294,Carpenter,Gupta Tailors,5082400842,West Bengal,fitting woodwork polishing,1,1143
+295,Painter,Ansari Warehousing,5109324808,Gujarat,polishing painting wall_putty,7,1181
+296,Plumber,Ansari Warehousing,5109324808,Gujarat,maintenance pipe_fitting repair,4,698
+297,Cleaner,Gupta Constructions,5679740344,West Bengal,sweeping waste_handling washing,3,553
+298,Cleaner,Das Constructions,5967054668,Bihar,cleaning sweeping,0,503
+299,Mason,Rathore Contractors,5322602563,Rajasthan,tile_work masonry loading,8,1181
+300,Welder,Rathore Logistics,5013990490,Haryana,cutting fabrication,5,591
+301,Construction Worker,Kumar Agro,5654145868,Maharashtra,plastering masonry painting,7,632
+302,Construction Worker,Thakur Hotel,5999386774,Gujarat,plastering masonry painting,2,630
+303,Farm Worker,Gupta Enterprises,5607337543,Bihar,irrigation harvesting,3,570
+304,Electrician,Shah Hotel,5916697848,Delhi,fitting maintenance repair,1,689
+305,Delivery Rider,Rathore Contractors,5322602563,Rajasthan,navigation loading,4,440
+306,Warehouse Helper,Pandey Fabrication,5977034824,West Bengal,loading stock_handling cleaning,6,556
+307,Mason,Yadav Tailors,5363495788,Maharashtra,loading tile_work,8,1242
+308,Cook,Mishra Tailors,5369957773,West Bengal,kitchen_help washing,3,892
+309,Mechanic,Singh Securities,5183473829,West Bengal,vehicle_repair maintenance wiring,4,1142
+310,Cleaner,Singh Constructions,5133890838,Gujarat,waste_handling washing sweeping,1,565
+311,Cleaner,Thakur Tailors,5980841241,Uttar Pradesh,waste_handling sweeping cleaning,5,650
+312,Cleaner,Gupta Constructions,5679740344,West Bengal,washing sweeping cleaning,0,440
+313,Construction Worker,Gupta Constructions,5679740344,West Bengal,painting masonry,3,917
+314,Farm Worker,Chauhan Logistics,5516808760,Bihar,sowing loading irrigation,3,454
+315,Painter,Sharma Constructions,5947775204,West Bengal,wall_putty painting plastering,2,468
+316,Driver,Rathore Contractors,5322602563,Rajasthan,vehicle_repair loading driving,6,1191
+317,Carpenter,Das Constructions,5967054668,Bihar,fitting furniture polishing,8,653
+318,Construction Worker,Patel Securities,5574443135,Uttar Pradesh,masonry plastering loading,4,1103
+319,Mechanic,Rathore Contractors,5322602563,Rajasthan,vehicle_repair maintenance,7,711
+320,Domestic Helper,Verma Traders,5450533158,Gujarat,washing cleaning cooking,1,313
+321,Cleaner,Prasad Agro,5465787133,Uttar Pradesh,waste_handling cleaning,8,339
+322,Warehouse Helper,Pandey Fabrication,5977034824,West Bengal,loading packing,6,438
+323,Driver,Kumar Agro,5654145868,Maharashtra,vehicle_repair loading,6,886
+324,Domestic Helper,Das Warehousing,5190229413,Uttar Pradesh,cleaning cooking child_care,1,248
+325,Cook,Gupta Hotel,5773602606,Rajasthan,kitchen_help washing,5,748
+326,Farm Worker,Kushwaha Services,5419049663,Uttar Pradesh,sowing harvesting,8,504
+327,Security Guard,Prasad Warehousing,5672423884,Gujarat,monitoring night_duty,7,704
+328,Mason,Gupta Tailors,5082400842,West Bengal,loading tile_work,8,1006
+329,Construction Worker,Tiwari Enterprises,5043321819,Gujarat,painting loading plastering,8,782
+330,Carpenter,Ansari Agro,5166587603,Gujarat,woodwork polishing fitting,2,1124
+331,Plumber,Gupta Hotel,5773602606,Rajasthan,maintenance repair pipe_fitting,2,1037
+332,Construction Worker,Gupta Builders,5913619399,Delhi,loading masonry,6,510
+333,Welder,Kumar Agro,5654145868,Maharashtra,welding cutting,1,1406
+334,Painter,Sharma Constructions,5947775204,West Bengal,polishing wall_putty plastering,8,1201
+335,Security Guard,Patel Enterprises,5693406088,Bihar,monitoring reporting,6,748
+336,Mechanic,Shah Securities,5030564139,Maharashtra,wiring maintenance engine_repair,8,618
+337,Warehouse Helper,Meena Tailors,5687234309,Delhi,packing cleaning,6,829
+338,Electrician,Meena Enterprises,5746488771,Delhi,maintenance wiring fitting,5,642
+339,Mason,Pandey Services,5814893252,Delhi,loading plastering tile_work,4,883
+340,Cook,Gupta Hotel,5773602606,Rajasthan,cleaning kitchen_help,6,1026
+341,Cook,Shah Securities,5030564139,Maharashtra,washing cleaning kitchen_help,8,915
+342,Mechanic,Thakur Industries,5172788957,Gujarat,engine_repair vehicle_repair,7,1077
+343,Delivery Rider,Singh Motors,5513338726,Haryana,navigation loading delivery,8,951
+344,Mason,Jha Constructions,5805310033,Delhi,loading tile_work,8,589
+345,Cook,Rathore Logistics,5013990490,Haryana,cleaning washing,1,323
+346,Warehouse Helper,Mandal Logistics,5987769453,Uttar Pradesh,cleaning stock_handling,6,836
+347,Driver,Yadav Warehousing,5182278248,Gujarat,vehicle_repair loading navigation,8,420
+348,Farm Worker,Gupta Hotel,5773602606,Rajasthan,sowing loading irrigation,1,560
+349,Carpenter,Shah Hotel,5916697848,Delhi,polishing woodwork,1,1131
+350,Mason,Yadav Securities,5067165726,Haryana,plastering loading masonry,1,973
+351,Security Guard,Meena Builders,5434558122,Bihar,monitoring security night_duty,0,871
+352,Mason,Shah Securities,5030564139,Maharashtra,tile_work plastering,0,1324
+353,Delivery Rider,Meena Builders,5434558122,Bihar,delivery navigation,5,1169
+354,Mason,Verma Constructions,5037917693,Gujarat,tile_work masonry plastering,6,886
+355,Cook,Verma Traders,5450533158,Gujarat,washing cleaning,7,335
+356,Plumber,Kumar Tailors,5499727875,Maharashtra,fitting maintenance,8,1211
+357,Tailor,Thakur Industries,5172788957,Gujarat,alteration cutting,3,855
+358,Plumber,Mishra Traders,5913341232,Uttar Pradesh,maintenance fitting,0,1244
+359,Construction Worker,Pandey Fabrication,5977034824,West Bengal,plastering masonry painting,4,1128
+360,Painter,Thakur Tailors,5980841241,Uttar Pradesh,polishing painting,7,1257
+361,Warehouse Helper,Rathore Contractors,5322602563,Rajasthan,stock_handling loading,6,701
+362,Carpenter,Mandal Warehousing,5498941343,Maharashtra,polishing woodwork fitting,3,859
+363,Tailor,Rathore Builders,5699854353,Rajasthan,cutting stitching alteration,6,589
+364,Electrician,Gupta Builders,5913619399,Delhi,repair maintenance,2,931
+365,Mechanic,Prasad Warehousing,5672423884,Gujarat,vehicle_repair engine_repair wiring,5,733
+366,Cleaner,Thakur Hotel,5999386774,Gujarat,waste_handling sweeping,6,589
+367,Mechanic,Thakur Industries,5172788957,Gujarat,engine_repair maintenance,6,622
+368,Electrician,Mandal Logistics,5987769453,Uttar Pradesh,maintenance fitting repair,2,1436
+369,Plumber,Mandal Logistics,5987769453,Uttar Pradesh,pipe_fitting maintenance,0,536
+370,Warehouse Helper,Jha Home Services,5429671756,Maharashtra,cleaning stock_handling packing,7,854
+371,Cook,Ali Home Services,5317810801,Bihar,cooking washing,1,975
+372,Delivery Rider,Singh Builders,5640052427,Gujarat,driving loading delivery,6,448
+373,Delivery Rider,Meena Enterprises,5746488771,Delhi,driving navigation delivery,0,1058
+374,Mason,Thakur Industries,5172788957,Gujarat,masonry plastering loading,8,823
+375,Carpenter,Das Constructions,5967054668,Bihar,furniture woodwork polishing,3,1094
+376,Cleaner,Das Warehousing,5190229413,Uttar Pradesh,sweeping waste_handling,1,391
+377,Plumber,Khan Home Services,5940265423,Maharashtra,fitting repair,2,1192
+378,Mechanic,Mandal Logistics,5987769453,Uttar Pradesh,wiring maintenance engine_repair,7,1003
+379,Farm Worker,Rathore Builders,5699854353,Rajasthan,irrigation loading harvesting,4,823
+380,Mason,Thakur Agro,5842513542,West Bengal,masonry plastering tile_work,1,916
+381,Warehouse Helper,Jha Motors,5320163287,Delhi,stock_handling cleaning loading,4,692
+382,Domestic Helper,Kumar Enterprises,5429401965,Maharashtra,cleaning cooking,2,250
+383,Farm Worker,Meena Builders,5434558122,Bihar,sowing irrigation,8,423
+384,Painter,Shah Enterprises,5845146270,Rajasthan,polishing plastering painting,6,866
+385,Farm Worker,Yadav Securities,5067165726,Haryana,loading sowing harvesting,0,330
+386,Plumber,Singh Securities,5183473829,West Bengal,maintenance repair,2,503
+387,Mason,Mandal Contractors,5449353487,Rajasthan,masonry tile_work,3,1150
+388,Mason,Khan Home Services,5940265423,Maharashtra,tile_work masonry,7,945
+389,Painter,Prasad Warehousing,5672423884,Gujarat,plastering painting polishing,4,739
+390,Welder,Shah Securities,5030564139,Maharashtra,fabrication fitting cutting,7,926
+391,Mason,Pandey Fabrication,5977034824,West Bengal,plastering masonry,3,1158
+392,Warehouse Helper,Rawat Hotel,5159514846,Maharashtra,stock_handling loading,0,289
+393,Carpenter,Meena Builders,5434558122,Bihar,furniture fitting polishing,4,525
+394,Warehouse Helper,Chauhan Enterprises,5256746807,Uttar Pradesh,packing loading,8,871
+395,Security Guard,Kushwaha Services,5419049663,Uttar Pradesh,monitoring night_duty security,3,704
+396,Delivery Rider,Meena Tailors,5687234309,Delhi,delivery driving navigation,7,1187
+397,Plumber,Mishra Tailors,5369957773,West Bengal,repair fitting pipe_fitting,3,1306
+398,Warehouse Helper,Patel Securities,5574443135,Uttar Pradesh,cleaning loading,1,757
+399,Warehouse Helper,Thakur Hotel,5999386774,Gujarat,packing stock_handling,1,555
+400,Welder,Rathore Logistics,5013990490,Haryana,fabrication cutting fitting,3,1344
+401,Driver,Verma Constructions,5037917693,Gujarat,loading vehicle_repair driving,4,691
+402,Construction Worker,Kumar Tailors,5499727875,Maharashtra,loading plastering,2,1199
+403,Driver,Mishra Traders,5913341232,Uttar Pradesh,loading navigation,0,981
+404,Construction Worker,Singh Motors,5513338726,Haryana,painting plastering masonry,3,715
+405,Welder,Yadav Securities,5067165726,Haryana,cutting fitting,4,1075
+406,Mason,Patel Securities,5574443135,Uttar Pradesh,plastering loading tile_work,6,763
+407,Mechanic,Singh Constructions,5133890838,Gujarat,vehicle_repair maintenance wiring,3,1356
+408,Construction Worker,Rawat Hotel,5159514846,Maharashtra,painting loading plastering,2,681
+409,Delivery Rider,Rathore Contractors,5322602563,Rajasthan,navigation driving delivery,3,947
+410,Welder,Rathore Logistics,5013990490,Haryana,fabrication welding,3,584
+411,Mechanic,Patel Enterprises,5693406088,Bihar,wiring maintenance,2,1294
+412,Delivery Rider,Gupta Hotel,5773602606,Rajasthan,delivery navigation driving,8,1115
+413,Painter,Mandal Securities,5009788208,Uttar Pradesh,plastering wall_putty,5,867
+414,Painter,Patel Securities,5574443135,Uttar Pradesh,wall_putty polishing painting,2,1188
+415,Welder,Kumar Enterprises,5429401965,Maharashtra,welding fitting,4,678
+416,Farm Worker,Ansari Builders,5928327648,Bihar,irrigation loading harvesting,3,768
+417,Farm Worker,Rathore Securities,5701543039,Uttar Pradesh,loading irrigation sowing,4,358
+418,Mechanic,Ansari Builders,5928327648,Bihar,wiring maintenance engine_repair,8,1424
+419,Cook,Ansari Builders,5928327648,Bihar,washing kitchen_help cleaning,2,900
+420,Warehouse Helper,Das Constructions,5967054668,Bihar,stock_handling packing cleaning,2,442
+421,Security Guard,Jha Home Services,5429671756,Maharashtra,monitoring night_duty,2,973
+422,Construction Worker,Gupta Constructions,5679740344,West Bengal,plastering masonry,7,775
+423,Mechanic,Singh Securities,5183473829,West Bengal,vehicle_repair maintenance wiring,2,791
+424,Cook,Mandal Securities,5009788208,Uttar Pradesh,kitchen_help cleaning,1,1024
+425,Plumber,Rathore Securities,5701543039,Uttar Pradesh,pipe_fitting fitting,5,1315
+426,Carpenter,Rathore Securities,5701543039,Uttar Pradesh,polishing woodwork furniture,4,1122
+427,Mason,Saini Industries,5149190586,Maharashtra,plastering masonry,2,537
+428,Painter,Gupta Enterprises,5607337543,Bihar,polishing painting plastering,4,1099
+429,Cleaner,Verma Constructions,5037917693,Gujarat,washing waste_handling sweeping,0,304
+430,Mason,Ali Agro,5618324210,Haryana,loading tile_work,2,1201
+431,Construction Worker,Ansari Warehousing,5109324808,Gujarat,painting plastering,5,503
+432,Mechanic,Rathore Logistics,5013990490,Haryana,maintenance engine_repair wiring,0,704
+433,Mechanic,Rathore Securities,5701543039,Uttar Pradesh,vehicle_repair wiring maintenance,6,653
+434,Mason,Pandey Services,5814893252,Delhi,loading plastering,1,611
+435,Tailor,Pandey Fabrication,5977034824,West Bengal,alteration embroidery stitching,1,445
+436,Carpenter,Singh Securities,5183473829,West Bengal,polishing furniture,2,878
+437,Tailor,Yadav Warehousing,5182278248,Gujarat,stitching cutting,2,532
+438,Tailor,Kushwaha Services,5419049663,Uttar Pradesh,stitching alteration embroidery,0,445
+439,Security Guard,Pandey Services,5814893252,Delhi,security monitoring night_duty,1,863
+440,Electrician,Mandal Contractors,5449353487,Rajasthan,repair wiring fitting,4,939
+441,Driver,Rathore Securities,5701543039,Uttar Pradesh,loading navigation,2,1165
+442,Warehouse Helper,Gupta Tailors,5082400842,West Bengal,cleaning loading,8,600
+443,Cook,Das Builders,5849593103,Rajasthan,kitchen_help cooking cleaning,8,972
+444,Warehouse Helper,Prasad Warehousing,5672423884,Gujarat,packing loading stock_handling,1,310
+445,Mason,Mandal Contractors,5449353487,Rajasthan,tile_work loading masonry,1,1272
+446,Construction Worker,Saini Industries,5149190586,Maharashtra,masonry plastering,8,913
+447,Carpenter,Jha Constructions,5805310033,Delhi,woodwork furniture fitting,3,1201
+448,Delivery Rider,Verma Constructions,5037917693,Gujarat,navigation delivery,0,531
+449,Carpenter,Yadav Warehousing,5182278248,Gujarat,woodwork fitting polishing,1,853
+450,Cook,Jha Industries,5467065627,Haryana,washing kitchen_help cooking,8,694
+451,Cook,Khan Warehousing,5631165667,Delhi,washing cleaning kitchen_help,3,849
+452,Plumber,Ansari Builders,5928327648,Bihar,maintenance pipe_fitting,8,811
+453,Cook,Mishra Tailors,5369957773,West Bengal,cooking kitchen_help cleaning,7,484
+454,Mason,Mandal Services,5148951343,Bihar,tile_work loading masonry,4,675
+455,Construction Worker,Khan Warehousing,5631165667,Delhi,loading painting,2,896
+456,Tailor,Ali Motors,5537556464,Uttar Pradesh,cutting embroidery stitching,6,1032
+457,Mason,Gupta Constructions,5679740344,West Bengal,tile_work plastering loading,6,445
+458,Painter,Sharma Constructions,5947775204,West Bengal,painting polishing plastering,3,1020
+459,Construction Worker,Singh Motors,5513338726,Haryana,loading masonry plastering,1,921
+460,Tailor,Chauhan Enterprises,5256746807,Uttar Pradesh,stitching cutting embroidery,5,931
+461,Delivery Rider,Mandal Contractors,5449353487,Rajasthan,loading delivery,1,961
+462,Warehouse Helper,Yadav Tailors,5363495788,Maharashtra,packing cleaning,1,882
+463,Delivery Rider,Khan Home Services,5940265423,Maharashtra,loading driving navigation,0,661
+464,Mechanic,Sharma Constructions,5947775204,West Bengal,maintenance wiring,7,1032
+465,Carpenter,Singh Motors,5513338726,Haryana,fitting woodwork,5,928
+466,Painter,Thakur Agro,5842513542,West Bengal,painting polishing,8,1107
+467,Warehouse Helper,Gupta Enterprises,5607337543,Bihar,packing stock_handling,1,342
+468,Tailor,Pandey Services,5814893252,Delhi,stitching embroidery,7,943
+469,Farm Worker,Pandey Fabrication,5977034824,West Bengal,loading harvesting,5,853
+470,Welder,Das Builders,5849593103,Rajasthan,welding fabrication fitting,3,1353
+471,Cleaner,Das Contractors,5475107991,Uttar Pradesh,waste_handling cleaning,8,660
+472,Construction Worker,Das Warehousing,5190229413,Uttar Pradesh,plastering masonry,3,948
+473,Mechanic,Ali Motors,5537556464,Uttar Pradesh,wiring vehicle_repair maintenance,4,1131
+474,Warehouse Helper,Kushwaha Services,5419049663,Uttar Pradesh,loading cleaning,6,502
+475,Cook,Sharma Home Services,5127484677,Bihar,cooking kitchen_help washing,4,883
+476,Plumber,Jha Constructions,5805310033,Delhi,maintenance pipe_fitting repair,5,1349
+477,Carpenter,Shah Hotel,5916697848,Delhi,furniture fitting woodwork,1,1017
+478,Cleaner,Thakur Constructions,5112805982,Gujarat,cleaning sweeping,8,445
+479,Warehouse Helper,Kumar Tailors,5499727875,Maharashtra,cleaning packing,7,332
+480,Welder,Mandal Securities,5009788208,Uttar Pradesh,welding fabrication cutting,2,1078
+481,Electrician,Singh Builders,5640052427,Gujarat,maintenance fitting,5,911
+482,Welder,Ansari Agro,5166587603,Gujarat,fabrication fitting welding,4,811
+483,Carpenter,Mishra Traders,5913341232,Uttar Pradesh,furniture polishing fitting,1,1295
+484,Mechanic,Das Warehousing,5190229413,Uttar Pradesh,maintenance engine_repair vehicle_repair,5,1037
+485,Farm Worker,Singh Constructions,5133890838,Gujarat,harvesting loading,4,850
+486,Driver,Shah Securities,5030564139,Maharashtra,navigation loading,3,602
+487,Warehouse Helper,Singh Builders,5640052427,Gujarat,loading cleaning,8,758
+488,Domestic Helper,Mandal Services,5148951343,Bihar,child_care cleaning,1,692
+489,Security Guard,Yadav Securities,5067165726,Haryana,reporting monitoring,4,689
+490,Warehouse Helper,Mandal Warehousing,5498941343,Maharashtra,cleaning stock_handling loading,8,615
+491,Mason,Gupta Enterprises,5607337543,Bihar,plastering masonry,1,864
+492,Tailor,Mandal Logistics,5987769453,Uttar Pradesh,stitching alteration cutting,3,1058
+493,Delivery Rider,Khan Home Services,5940265423,Maharashtra,delivery loading driving,3,911
+494,Electrician,Kumar Tailors,5499727875,Maharashtra,maintenance repair,0,786
+495,Security Guard,Thakur Tailors,5980841241,Uttar Pradesh,monitoring reporting,8,986
+496,Warehouse Helper,Yadav Tailors,5363495788,Maharashtra,stock_handling packing,2,826
+497,Plumber,Verma Constructions,5037917693,Gujarat,repair fitting,8,955
+498,Security Guard,Yadav Industries,5164752553,Rajasthan,security monitoring,6,327
+499,Delivery Rider,Kumar Agro,5654145868,Maharashtra,loading navigation,8,1131
+500,Plumber,Thakur Constructions,5112805982,Gujarat,fitting maintenance repair,3,1265
+501,Plumber,Yadav Warehousing,5182278248,Gujarat,repair maintenance pipe_fitting,8,693
+502,Plumber,Jha Constructions,5805310033,Delhi,fitting repair,5,1268
+503,Security Guard,Thakur Industries,5172788957,Gujarat,reporting monitoring,6,539
+504,Warehouse Helper,Jha Motors,5320163287,Delhi,cleaning packing loading,6,743
+505,Mechanic,Yadav Industries,5164752553,Rajasthan,maintenance vehicle_repair,8,1013
+506,Electrician,Jha Motors,5320163287,Delhi,repair wiring,5,821
+507,Mason,Thakur Industries,5172788957,Gujarat,tile_work loading plastering,6,1055
+508,Cleaner,Yadav Industries,5164752553,Rajasthan,washing cleaning sweeping,2,395
+509,Tailor,Verma Constructions,5037917693,Gujarat,cutting embroidery,3,1051
+510,Mason,Das Builders,5849593103,Rajasthan,tile_work masonry,2,705
+511,Carpenter,Das Warehousing,5190229413,Uttar Pradesh,polishing fitting furniture,2,1339
+512,Warehouse Helper,Jha Industries,5467065627,Haryana,cleaning stock_handling loading,4,868
+513,Plumber,Saini Industries,5149190586,Maharashtra,pipe_fitting fitting repair,8,1011
+514,Painter,Pandey Services,5814893252,Delhi,painting plastering,1,946
+515,Tailor,Singh Motors,5513338726,Haryana,cutting alteration embroidery,0,642
+516,Plumber,Mandal Warehousing,5498941343,Maharashtra,repair pipe_fitting maintenance,7,815
+517,Mechanic,Khan Warehousing,5631165667,Delhi,maintenance vehicle_repair,2,1275
+518,Electrician,Sharma Home Services,5127484677,Bihar,fitting maintenance wiring,7,1337
+519,Mason,Jha Constructions,5805310033,Delhi,tile_work loading masonry,0,894
+520,Driver,Sharma Builders,5615594078,Uttar Pradesh,loading navigation,2,750
+521,Mechanic,Mandal Logistics,5987769453,Uttar Pradesh,vehicle_repair maintenance,5,1109
+522,Mason,Rathore Securities,5701543039,Uttar Pradesh,masonry plastering,7,983
+523,Mechanic,Ansari Agro,5166587603,Gujarat,maintenance wiring,6,1002
+524,Electrician,Patel Enterprises,5693406088,Bihar,fitting wiring repair,2,1193
+525,Carpenter,Jha Industries,5467065627,Haryana,woodwork furniture,7,834
+526,Cleaner,Sharma Home Services,5127484677,Bihar,waste_handling cleaning washing,5,548
+527,Security Guard,Das Builders,5849593103,Rajasthan,reporting security,7,829
+528,Tailor,Das Tailors,5823662994,Gujarat,embroidery stitching cutting,0,544
+529,Electrician,Rathore Builders,5699854353,Rajasthan,maintenance wiring fitting,1,589
+530,Painter,Rathore Logistics,5013990490,Haryana,polishing plastering painting,1,636
+531,Plumber,Thakur Constructions,5112805982,Gujarat,fitting repair pipe_fitting,2,944
+532,Tailor,Chauhan Logistics,5516808760,Bihar,embroidery stitching,4,1040
+533,Carpenter,Patel Enterprises,5693406088,Bihar,fitting woodwork,1,465
+534,Welder,Rathore Logistics,5013990490,Haryana,fitting cutting,4,1022
+535,Warehouse Helper,Shah Securities,5030564139,Maharashtra,packing cleaning,6,517
+536,Cleaner,Sharma Constructions,5947775204,West Bengal,washing sweeping cleaning,5,254
+537,Welder,Singh Securities,5183473829,West Bengal,welding cutting fabrication,2,1465
+538,Plumber,Verma Traders,5450533158,Gujarat,pipe_fitting fitting,4,1109
+539,Construction Worker,Jha Constructions,5805310033,Delhi,plastering loading,8,715
+540,Cleaner,Mandal Services,5148951343,Bihar,cleaning sweeping washing,5,650
+541,Cook,Yadav Warehousing,5182278248,Gujarat,cooking kitchen_help cleaning,4,985
+542,Tailor,Sharma Builders,5615594078,Uttar Pradesh,stitching alteration cutting,3,508
+543,Mechanic,Rathore Logistics,5013990490,Haryana,maintenance wiring vehicle_repair,7,510
+544,Farm Worker,Saini Motors,5532871012,Haryana,loading irrigation,8,495
+545,Mechanic,Pandey Agro,5136783777,Delhi,vehicle_repair maintenance wiring,8,1421
+546,Domestic Helper,Rathore Contractors,5322602563,Rajasthan,cooking child_care,7,293
+547,Warehouse Helper,Thakur Constructions,5112805982,Gujarat,stock_handling packing loading,0,738
+548,Carpenter,Rathore Securities,5701543039,Uttar Pradesh,furniture polishing,2,1128
+549,Cook,Jha Motors,5320163287,Delhi,cleaning washing kitchen_help,3,1010
+550,Domestic Helper,Rawat Hotel,5159514846,Maharashtra,washing child_care,2,249
+551,Mechanic,Yadav Industries,5164752553,Rajasthan,wiring vehicle_repair maintenance,8,719
+552,Cook,Rathore Constructions,5699016272,Delhi,cleaning kitchen_help cooking,3,385
+553,Driver,Kumar Enterprises,5429401965,Maharashtra,driving vehicle_repair,2,806
+554,Mechanic,Thakur Constructions,5112805982,Gujarat,vehicle_repair engine_repair wiring,8,816
+555,Electrician,Thakur Constructions,5112805982,Gujarat,fitting wiring maintenance,3,837
+556,Mechanic,Rathore Contractors,5322602563,Rajasthan,engine_repair maintenance,6,914
+557,Painter,Das Builders,5849593103,Rajasthan,polishing painting,4,711
+558,Domestic Helper,Saini Industries,5149190586,Maharashtra,cleaning cooking washing,2,748
+559,Delivery Rider,Das Contractors,5475107991,Uttar Pradesh,loading delivery navigation,1,599
+560,Driver,Thakur Agro,5842513542,West Bengal,driving loading navigation,5,503
+561,Domestic Helper,Rathore Securities,5701543039,Uttar Pradesh,child_care cleaning,6,629
+562,Plumber,Saini Motors,5532871012,Haryana,maintenance fitting,8,1328
+563,Tailor,Thakur Home Services,5277434873,Rajasthan,alteration embroidery cutting,0,489
+564,Cleaner,Thakur Industries,5172788957,Gujarat,cleaning waste_handling,1,277
+565,Carpenter,Chauhan Enterprises,5256746807,Uttar Pradesh,woodwork furniture polishing,8,783
+566,Security Guard,Yadav Industries,5164752553,Rajasthan,security reporting,7,909
+567,Plumber,Yadav Industries,5164752553,Rajasthan,fitting maintenance pipe_fitting,8,951
+568,Welder,Jha Motors,5320163287,Delhi,cutting fitting fabrication,3,935
+569,Farm Worker,Meena Enterprises,5746488771,Delhi,harvesting loading,3,318
+570,Delivery Rider,Thakur Agro,5842513542,West Bengal,loading delivery,1,759
+571,Electrician,Singh Motors,5513338726,Haryana,repair maintenance,4,1162
+572,Driver,Shah Enterprises,5845146270,Rajasthan,loading navigation vehicle_repair,7,474
+573,Electrician,Thakur Home Services,5277434873,Rajasthan,wiring fitting,8,1274
+574,Security Guard,Gupta Hotel,5773602606,Rajasthan,monitoring security reporting,1,529
+575,Domestic Helper,Ansari Builders,5928327648,Bihar,cooking child_care,3,459
+576,Welder,Saini Industries,5149190586,Maharashtra,cutting fitting,4,625
+577,Tailor,Singh Constructions,5133890838,Gujarat,stitching cutting,4,493
+578,Mechanic,Meena Contractors,5639821465,Rajasthan,maintenance wiring,4,931
+579,Security Guard,Meena Enterprises,5746488771,Delhi,night_duty security,6,807
+580,Electrician,Mandal Logistics,5987769453,Uttar Pradesh,repair fitting wiring,5,1293
+581,Delivery Rider,Khan Home Services,5940265423,Maharashtra,navigation loading delivery,0,894
+582,Welder,Gupta Tailors,5082400842,West Bengal,welding fitting fabrication,2,935
+583,Painter,Gupta Tailors,5082400842,West Bengal,wall_putty plastering polishing,8,522
+584,Carpenter,Saini Industries,5149190586,Maharashtra,woodwork polishing furniture,8,637
+585,Warehouse Helper,Jha Home Services,5429671756,Maharashtra,cleaning packing loading,6,763
+586,Cook,Thakur Agro,5842513542,West Bengal,kitchen_help cooking,8,783
+587,Driver,Pandey Agro,5136783777,Delhi,vehicle_repair navigation driving,1,1212
+588,Farm Worker,Kumar Tailors,5499727875,Maharashtra,sowing harvesting,3,535
+589,Cook,Shah Securities,5030564139,Maharashtra,cleaning kitchen_help washing,6,1073
+590,Driver,Ali Home Services,5317810801,Bihar,loading vehicle_repair,4,708
+591,Cook,Thakur Constructions,5112805982,Gujarat,cleaning washing cooking,6,741
+592,Carpenter,Ansari Warehousing,5109324808,Gujarat,polishing fitting furniture,3,640
+593,Construction Worker,Mandal Securities,5009788208,Uttar Pradesh,masonry painting loading,4,1003
+594,Delivery Rider,Jha Securities,5273545494,Delhi,delivery navigation driving,6,829
+595,Mechanic,Jha Industries,5467065627,Haryana,maintenance wiring vehicle_repair,4,1105
+596,Security Guard,Khan Home Services,5940265423,Maharashtra,security night_duty,5,373
+597,Cook,Patel Enterprises,5693406088,Bihar,cleaning cooking,5,986
+598,Cook,Ali Home Services,5317810801,Bihar,washing kitchen_help cooking,8,681
+599,Painter,Mishra Tailors,5369957773,West Bengal,plastering wall_putty,5,865
+600,Driver,Ali Home Services,5317810801,Bihar,vehicle_repair driving,5,1035
+601,Delivery Rider,Yadav Industries,5164752553,Rajasthan,navigation loading delivery,1,746
+602,Cleaner,Jha Securities,5273545494,Delhi,waste_handling washing,7,612
+603,Security Guard,Prasad Agro,5465787133,Uttar Pradesh,security reporting night_duty,7,925
+604,Mechanic,Kushwaha Services,5419049663,Uttar Pradesh,maintenance wiring,0,1147
+605,Driver,Yadav Industries,5164752553,Rajasthan,navigation driving loading,7,542
+606,Construction Worker,Mandal Securities,5009788208,Uttar Pradesh,masonry loading plastering,5,619
+607,Cook,Singh Motors,5513338726,Haryana,cleaning washing kitchen_help,3,891
+608,Painter,Saini Industries,5149190586,Maharashtra,plastering wall_putty,3,786
+609,Driver,Thakur Industries,5172788957,Gujarat,vehicle_repair loading navigation,8,507
+610,Electrician,Rathore Securities,5701543039,Uttar Pradesh,maintenance wiring,7,1024
+611,Driver,Rathore Securities,5701543039,Uttar Pradesh,vehicle_repair loading,4,646
+612,Delivery Rider,Das Builders,5849593103,Rajasthan,loading navigation driving,4,795
+613,Mechanic,Khan Home Services,5940265423,Maharashtra,engine_repair wiring vehicle_repair,2,802
+614,Mason,Rathore Securities,5701543039,Uttar Pradesh,plastering tile_work,2,1246
+615,Warehouse Helper,Yadav Tailors,5363495788,Maharashtra,stock_handling loading cleaning,0,659
+616,Cook,Pandey Agro,5136783777,Delhi,cooking washing kitchen_help,4,1000
+617,Domestic Helper,Yadav Industries,5164752553,Rajasthan,cleaning cooking child_care,8,448
+618,Plumber,Yadav Tailors,5363495788,Maharashtra,pipe_fitting fitting,8,842
+619,Painter,Patel Securities,5574443135,Uttar Pradesh,wall_putty painting polishing,1,1176
+620,Painter,Yadav Tailors,5363495788,Maharashtra,polishing plastering wall_putty,3,551
+621,Plumber,Thakur Home Services,5277434873,Rajasthan,fitting maintenance pipe_fitting,2,1208
+622,Mason,Thakur Agro,5842513542,West Bengal,loading masonry,3,1350
+623,Cleaner,Das Builders,5849593103,Rajasthan,washing waste_handling sweeping,6,487
+624,Painter,Gupta Constructions,5679740344,West Bengal,painting plastering wall_putty,7,662
+625,Security Guard,Yadav Securities,5067165726,Haryana,reporting monitoring security,7,378
+626,Warehouse Helper,Ansari Agro,5166587603,Gujarat,packing stock_handling loading,6,683
+627,Mechanic,Shah Securities,5030564139,Maharashtra,vehicle_repair wiring maintenance,8,737
+628,Cook,Saini Industries,5149190586,Maharashtra,cooking cleaning,7,411
+629,Delivery Rider,Singh Motors,5513338726,Haryana,driving loading,4,842
+630,Driver,Chauhan Enterprises,5256746807,Uttar Pradesh,loading navigation,2,445
+631,Driver,Gupta Tailors,5082400842,West Bengal,navigation loading,5,569
+632,Farm Worker,Jha Constructions,5805310033,Delhi,irrigation sowing,4,823
+633,Security Guard,Prasad Agro,5465787133,Uttar Pradesh,night_duty monitoring security,3,358
+634,Carpenter,Pandey Services,5814893252,Delhi,polishing fitting furniture,1,1315
+635,Welder,Thakur Industries,5172788957,Gujarat,fabrication cutting,1,623
+636,Welder,Meena Enterprises,5746488771,Delhi,fitting fabrication welding,0,591
+637,Painter,Ali Motors,5537556464,Uttar Pradesh,painting polishing,3,872
+638,Cleaner,Khan Home Services,5940265423,Maharashtra,sweeping cleaning,8,745
+639,Farm Worker,Singh Constructions,5133890838,Gujarat,irrigation sowing harvesting,5,828
+640,Painter,Chauhan Constructions,5983930103,Uttar Pradesh,painting wall_putty,1,906
+641,Farm Worker,Shah Securities,5030564139,Maharashtra,loading harvesting sowing,7,769
+642,Driver,Kumar Tailors,5499727875,Maharashtra,navigation driving vehicle_repair,3,1219
+643,Painter,Khan Contractors,5719374529,Uttar Pradesh,wall_putty painting plastering,4,799
+644,Construction Worker,Prasad Agro,5465787133,Uttar Pradesh,loading painting,2,1168
+645,Cook,Chauhan Logistics,5516808760,Bihar,cleaning washing,4,830
+646,Farm Worker,Kushwaha Services,5419049663,Uttar Pradesh,harvesting sowing loading,7,290
+647,Mason,Singh Builders,5640052427,Gujarat,plastering tile_work,1,1171
+648,Cook,Sharma Home Services,5127484677,Bihar,washing cooking cleaning,8,554
+649,Warehouse Helper,Mishra Traders,5913341232,Uttar Pradesh,stock_handling packing loading,3,615
+650,Welder,Rathore Constructions,5699016272,Delhi,fabrication welding fitting,8,1061
+651,Cleaner,Jha Motors,5320163287,Delhi,washing sweeping,6,527
+652,Delivery Rider,Shah Securities,5030564139,Maharashtra,driving loading,5,727
+653,Warehouse Helper,Gupta Hotel,5773602606,Rajasthan,cleaning stock_handling packing,1,570
+654,Delivery Rider,Thakur Hotel,5999386774,Gujarat,navigation driving loading,7,665
+655,Tailor,Khan Home Services,5940265423,Maharashtra,embroidery cutting stitching,8,968
+656,Domestic Helper,Rathore Contractors,5322602563,Rajasthan,cleaning washing cooking,2,806
+657,Painter,Mandal Services,5148951343,Bihar,plastering polishing wall_putty,2,944
+658,Mason,Tiwari Enterprises,5043321819,Gujarat,loading tile_work,8,567
+659,Driver,Shah Enterprises,5845146270,Rajasthan,navigation vehicle_repair,8,741
+660,Security Guard,Das Contractors,5475107991,Uttar Pradesh,monitoring night_duty,8,715
+661,Mechanic,Khan Home Services,5940265423,Maharashtra,vehicle_repair wiring maintenance,3,501
+662,Warehouse Helper,Tiwari Enterprises,5043321819,Gujarat,loading cleaning,3,840
+663,Carpenter,Sharma Builders,5615594078,Uttar Pradesh,fitting woodwork polishing,6,1107
+664,Electrician,Singh Constructions,5133890838,Gujarat,wiring maintenance,1,622
+665,Warehouse Helper,Yadav Industries,5164752553,Rajasthan,packing stock_handling cleaning,4,742
+666,Tailor,Das Constructions,5967054668,Bihar,cutting alteration,6,611
+667,Electrician,Gupta Tailors,5082400842,West Bengal,repair fitting maintenance,3,1124
+668,Plumber,Das Warehousing,5190229413,Uttar Pradesh,repair fitting maintenance,5,761
+669,Welder,Yadav Tailors,5363495788,Maharashtra,fitting welding,7,992
+670,Electrician,Meena Builders,5434558122,Bihar,wiring repair maintenance,2,1085
+671,Warehouse Helper,Kumar Tailors,5499727875,Maharashtra,loading cleaning stock_handling,7,716
+672,Driver,Shah Hotel,5916697848,Delhi,vehicle_repair driving navigation,4,728
+673,Electrician,Mandal Contractors,5449353487,Rajasthan,wiring repair,2,695
+674,Mechanic,Gupta Hotel,5773602606,Rajasthan,vehicle_repair engine_repair maintenance,0,1007
+675,Plumber,Mandal Securities,5009788208,Uttar Pradesh,maintenance fitting pipe_fitting,1,1252
+676,Electrician,Tiwari Enterprises,5043321819,Gujarat,wiring maintenance,8,755
+677,Electrician,Pandey Services,5814893252,Delhi,repair wiring maintenance,4,882
+678,Mason,Mandal Warehousing,5498941343,Maharashtra,plastering loading masonry,8,1295
+679,Farm Worker,Ali Motors,5537556464,Uttar Pradesh,irrigation sowing,2,523
+680,Farm Worker,Chauhan Logistics,5516808760,Bihar,loading irrigation,8,841
+681,Electrician,Kumar Agro,5654145868,Maharashtra,wiring repair,0,1145
+682,Construction Worker,Yadav Warehousing,5182278248,Gujarat,masonry loading painting,7,408
+683,Cleaner,Rawat Hotel,5159514846,Maharashtra,washing sweeping waste_handling,7,561
+684,Warehouse Helper,Khan Warehousing,5631165667,Delhi,cleaning stock_handling,3,849
+685,Carpenter,Kumar Enterprises,5429401965,Maharashtra,fitting woodwork furniture,6,1096
+686,Welder,Ali Home Services,5317810801,Bihar,cutting fitting,4,911
+687,Welder,Singh Motors,5513338726,Haryana,fabrication welding cutting,2,1438
+688,Farm Worker,Kumar Enterprises,5429401965,Maharashtra,harvesting irrigation,0,576
+689,Driver,Thakur Industries,5172788957,Gujarat,loading driving navigation,3,1138
+690,Mason,Rathore Logistics,5013990490,Haryana,loading plastering,2,599
+691,Tailor,Verma Traders,5450533158,Gujarat,embroidery cutting,3,512
+692,Farm Worker,Pandey Agro,5136783777,Delhi,irrigation loading harvesting,0,614
+693,Construction Worker,Saini Industries,5149190586,Maharashtra,loading plastering painting,2,756
+694,Mason,Gupta Hotel,5773602606,Rajasthan,plastering loading tile_work,6,711
+695,Construction Worker,Yadav Industries,5164752553,Rajasthan,plastering painting loading,0,516
+696,Delivery Rider,Patel Enterprises,5693406088,Bihar,navigation delivery driving,7,329
+697,Plumber,Patel Enterprises,5693406088,Bihar,maintenance repair,1,1192
+698,Electrician,Thakur Industries,5172788957,Gujarat,maintenance repair,5,961
+699,Warehouse Helper,Das Constructions,5967054668,Bihar,packing loading,5,792
+700,Cleaner,Das Constructions,5967054668,Bihar,washing waste_handling cleaning,1,282
+701,Delivery Rider,Singh Builders,5640052427,Gujarat,navigation loading,2,702
+702,Domestic Helper,Yadav Securities,5067165726,Haryana,cooking cleaning washing,0,362
+703,Domestic Helper,Prasad Agro,5465787133,Uttar Pradesh,washing child_care cleaning,3,494
+704,Driver,Mandal Contractors,5449353487,Rajasthan,vehicle_repair loading,5,946
+705,Cook,Verma Traders,5450533158,Gujarat,kitchen_help cooking,5,882
+706,Construction Worker,Thakur Agro,5842513542,West Bengal,plastering masonry,4,828
+707,Electrician,Yadav Warehousing,5182278248,Gujarat,fitting maintenance,7,651
+708,Tailor,Patel Enterprises,5693406088,Bihar,stitching embroidery,1,1101
+709,Security Guard,Chauhan Enterprises,5256746807,Uttar Pradesh,night_duty security monitoring,1,383
+710,Mechanic,Pandey Services,5814893252,Delhi,engine_repair vehicle_repair maintenance,1,449
+711,Cleaner,Jha Industries,5467065627,Haryana,washing sweeping cleaning,6,670
+712,Domestic Helper,Rathore Securities,5701543039,Uttar Pradesh,cooking washing cleaning,8,386
+713,Driver,Verma Traders,5450533158,Gujarat,loading navigation vehicle_repair,1,783
+714,Security Guard,Ali Agro,5618324210,Haryana,security reporting monitoring,4,350
+715,Mason,Mishra Tailors,5369957773,West Bengal,loading masonry,6,860
+716,Mechanic,Gupta Enterprises,5607337543,Bihar,engine_repair wiring,3,1094
+717,Construction Worker,Kumar Tailors,5499727875,Maharashtra,painting plastering loading,4,463
+718,Plumber,Sharma Home Services,5127484677,Bihar,repair pipe_fitting fitting,2,618
+719,Electrician,Das Tailors,5823662994,Gujarat,repair fitting,0,1132
+720,Construction Worker,Jha Industries,5467065627,Haryana,painting masonry,5,430
+721,Tailor,Yadav Securities,5067165726,Haryana,alteration cutting,3,634
+722,Mechanic,Pandey Agro,5136783777,Delhi,maintenance vehicle_repair,5,589
+723,Delivery Rider,Patel Securities,5574443135,Uttar Pradesh,navigation loading driving,1,780
+724,Cleaner,Thakur Constructions,5112805982,Gujarat,waste_handling washing cleaning,6,324
+725,Mechanic,Ansari Warehousing,5109324808,Gujarat,wiring vehicle_repair,2,733
+726,Painter,Mandal Logistics,5987769453,Uttar Pradesh,plastering painting polishing,3,1028
+727,Cook,Rathore Constructions,5699016272,Delhi,kitchen_help cooking,4,842
+728,Tailor,Tiwari Enterprises,5043321819,Gujarat,embroidery stitching,4,1118
+729,Delivery Rider,Ali Agro,5618324210,Haryana,navigation loading delivery,5,711
+730,Plumber,Thakur Hotel,5999386774,Gujarat,repair fitting,3,1169
+731,Plumber,Das Constructions,5967054668,Bihar,maintenance repair pipe_fitting,3,1226
+732,Carpenter,Tiwari Enterprises,5043321819,Gujarat,furniture fitting,5,827
+733,Domestic Helper,Jha Securities,5273545494,Delhi,cooking child_care washing,7,782
+734,Warehouse Helper,Rathore Logistics,5013990490,Haryana,loading stock_handling,6,447
+735,Farm Worker,Das Contractors,5475107991,Uttar Pradesh,irrigation harvesting,1,381
+736,Farm Worker,Verma Constructions,5037917693,Gujarat,irrigation harvesting,4,547
+737,Tailor,Patel Enterprises,5693406088,Bihar,alteration stitching,1,394
+738,Carpenter,Meena Tailors,5687234309,Delhi,polishing furniture fitting,5,860
+739,Carpenter,Prasad Agro,5465787133,Uttar Pradesh,furniture fitting,5,685
+740,Electrician,Saini Motors,5532871012,Haryana,maintenance wiring,3,1073
+741,Painter,Pandey Fabrication,5977034824,West Bengal,plastering polishing wall_putty,8,1015
+742,Mason,Gupta Tailors,5082400842,West Bengal,masonry loading plastering,6,808
+743,Carpenter,Verma Traders,5450533158,Gujarat,fitting polishing,1,447
+744,Electrician,Chauhan Enterprises,5256746807,Uttar Pradesh,wiring maintenance repair,1,1004
+745,Plumber,Singh Builders,5640052427,Gujarat,fitting pipe_fitting maintenance,6,835
+746,Delivery Rider,Shah Enterprises,5845146270,Rajasthan,navigation driving,1,414
+747,Cleaner,Gupta Enterprises,5607337543,Bihar,cleaning sweeping waste_handling,4,468
+748,Cleaner,Thakur Tailors,5980841241,Uttar Pradesh,cleaning waste_handling,1,613
+749,Construction Worker,Ali Motors,5537556464,Uttar Pradesh,masonry plastering,0,1167
+750,Warehouse Helper,Verma Constructions,5037917693,Gujarat,packing cleaning loading,6,397
+751,Farm Worker,Kumar Agro,5654145868,Maharashtra,irrigation sowing harvesting,5,345
+752,Security Guard,Chauhan Constructions,5983930103,Uttar Pradesh,night_duty reporting,6,661
+753,Electrician,Sharma Home Services,5127484677,Bihar,wiring repair,0,1314
+754,Mechanic,Khan Contractors,5719374529,Uttar Pradesh,engine_repair vehicle_repair maintenance,7,1266
+755,Tailor,Mandal Warehousing,5498941343,Maharashtra,embroidery alteration,3,682
+756,Plumber,Meena Tailors,5687234309,Delhi,pipe_fitting repair,5,1168
+757,Carpenter,Mishra Tailors,5369957773,West Bengal,fitting woodwork,6,777
+758,Delivery Rider,Sharma Constructions,5947775204,West Bengal,loading delivery navigation,4,591
+759,Security Guard,Sharma Builders,5615594078,Uttar Pradesh,reporting monitoring,1,399
+760,Cleaner,Das Tailors,5823662994,Gujarat,waste_handling cleaning washing,1,324
+761,Construction Worker,Ansari Agro,5166587603,Gujarat,masonry painting plastering,4,758
+762,Cleaner,Kushwaha Services,5419049663,Uttar Pradesh,sweeping washing,1,354
+763,Farm Worker,Saini Motors,5532871012,Haryana,loading harvesting sowing,7,855
+764,Plumber,Rathore Logistics,5013990490,Haryana,repair maintenance pipe_fitting,5,1289
+765,Cleaner,Meena Enterprises,5746488771,Delhi,waste_handling washing sweeping,0,414
+766,Welder,Gupta Tailors,5082400842,West Bengal,fitting cutting fabrication,5,698
+767,Plumber,Thakur Constructions,5112805982,Gujarat,fitting maintenance pipe_fitting,3,877
+768,Farm Worker,Gupta Tailors,5082400842,West Bengal,sowing irrigation harvesting,7,583
+769,Electrician,Mishra Tailors,5369957773,West Bengal,maintenance fitting,1,1285
+770,Cleaner,Meena Builders,5434558122,Bihar,washing cleaning sweeping,8,338
+771,Delivery Rider,Yadav Warehousing,5182278248,Gujarat,driving navigation,2,336
+772,Electrician,Chauhan Constructions,5983930103,Uttar Pradesh,repair fitting maintenance,0,1440
+773,Domestic Helper,Jha Constructions,5805310033,Delhi,washing child_care,5,639
+774,Driver,Chauhan Logistics,5516808760,Bihar,loading driving vehicle_repair,2,1011
+775,Security Guard,Khan Warehousing,5631165667,Delhi,reporting night_duty monitoring,2,1024
+776,Electrician,Thakur Hotel,5999386774,Gujarat,maintenance fitting,0,975
+777,Mechanic,Ansari Warehousing,5109324808,Gujarat,wiring maintenance,3,517
+778,Carpenter,Saini Industries,5149190586,Maharashtra,woodwork fitting,2,734
+779,Construction Worker,Gupta Builders,5913619399,Delhi,masonry plastering painting,0,952
+780,Driver,Yadav Tailors,5363495788,Maharashtra,navigation vehicle_repair,7,1131
+781,Mechanic,Mishra Traders,5913341232,Uttar Pradesh,wiring vehicle_repair maintenance,2,974
+782,Plumber,Yadav Industries,5164752553,Rajasthan,pipe_fitting maintenance,3,964
+783,Cook,Thakur Tailors,5980841241,Uttar Pradesh,washing cooking kitchen_help,1,553
+784,Security Guard,Verma Constructions,5037917693,Gujarat,night_duty reporting monitoring,0,559
+785,Painter,Singh Constructions,5133890838,Gujarat,plastering wall_putty polishing,0,508
+786,Electrician,Shah Hotel,5916697848,Delhi,repair wiring fitting,0,529
+787,Welder,Gupta Hotel,5773602606,Rajasthan,cutting fabrication,6,1191
+788,Electrician,Mandal Warehousing,5498941343,Maharashtra,repair wiring,2,856
+789,Delivery Rider,Rathore Constructions,5699016272,Delhi,delivery driving,0,713
+790,Driver,Yadav Warehousing,5182278248,Gujarat,driving vehicle_repair loading,8,1240
+791,Security Guard,Patel Enterprises,5693406088,Bihar,security night_duty,1,993
+792,Carpenter,Mandal Services,5148951343,Bihar,furniture woodwork,1,627
+793,Welder,Shah Enterprises,5845146270,Rajasthan,cutting fitting fabrication,6,845
+794,Mechanic,Jha Home Services,5429671756,Maharashtra,maintenance engine_repair,2,1279
+795,Tailor,Gupta Hotel,5773602606,Rajasthan,embroidery alteration cutting,5,904
+796,Painter,Yadav Tailors,5363495788,Maharashtra,polishing wall_putty painting,8,1037
+797,Delivery Rider,Rathore Securities,5701543039,Uttar Pradesh,delivery driving loading,8,446
+798,Cleaner,Yadav Industries,5164752553,Rajasthan,waste_handling cleaning,4,401
+799,Mechanic,Chauhan Constructions,5983930103,Uttar Pradesh,maintenance wiring,3,522
+800,Delivery Rider,Mandal Logistics,5987769453,Uttar Pradesh,driving delivery,3,1060
+801,Warehouse Helper,Thakur Hotel,5999386774,Gujarat,cleaning loading stock_handling,8,697
+802,Farm Worker,Mandal Securities,5009788208,Uttar Pradesh,irrigation loading harvesting,4,292
+803,Delivery Rider,Saini Industries,5149190586,Maharashtra,navigation loading driving,5,662
+804,Cook,Singh Motors,5513338726,Haryana,washing cleaning cooking,3,887
+805,Tailor,Yadav Warehousing,5182278248,Gujarat,cutting stitching alteration,1,667
+806,Mechanic,Gupta Builders,5913619399,Delhi,wiring maintenance vehicle_repair,5,1286
+807,Security Guard,Thakur Hotel,5999386774,Gujarat,reporting security night_duty,5,903
+808,Farm Worker,Gupta Tailors,5082400842,West Bengal,loading harvesting irrigation,3,384
+809,Mason,Jha Industries,5467065627,Haryana,tile_work loading,8,1207
+810,Delivery Rider,Meena Builders,5434558122,Bihar,delivery loading,8,800
+811,Electrician,Rathore Logistics,5013990490,Haryana,repair fitting maintenance,0,1493
+812,Carpenter,Singh Constructions,5133890838,Gujarat,polishing fitting furniture,4,1326
+813,Mechanic,Kumar Agro,5654145868,Maharashtra,maintenance vehicle_repair,0,1395
+814,Farm Worker,Shah Securities,5030564139,Maharashtra,loading harvesting,2,831
+815,Painter,Rathore Constructions,5699016272,Delhi,painting plastering wall_putty,5,1193
+816,Security Guard,Das Warehousing,5190229413,Uttar Pradesh,monitoring reporting,3,595
+817,Delivery Rider,Verma Constructions,5037917693,Gujarat,navigation driving,4,1047
+818,Construction Worker,Das Contractors,5475107991,Uttar Pradesh,plastering masonry,3,444
+819,Warehouse Helper,Jha Motors,5320163287,Delhi,packing loading cleaning,8,894
+820,Warehouse Helper,Thakur Agro,5842513542,West Bengal,cleaning loading packing,6,331
+821,Warehouse Helper,Meena Contractors,5639821465,Rajasthan,packing stock_handling cleaning,5,579
+822,Mason,Yadav Securities,5067165726,Haryana,loading tile_work masonry,1,1121
+823,Plumber,Das Builders,5849593103,Rajasthan,repair maintenance pipe_fitting,1,872
+824,Security Guard,Thakur Home Services,5277434873,Rajasthan,monitoring security night_duty,6,340
+825,Electrician,Singh Securities,5183473829,West Bengal,repair wiring fitting,5,1341
+826,Warehouse Helper,Kumar Enterprises,5429401965,Maharashtra,packing stock_handling,4,593
+827,Plumber,Jha Home Services,5429671756,Maharashtra,maintenance pipe_fitting fitting,7,912
+828,Welder,Meena Contractors,5639821465,Rajasthan,welding fitting cutting,4,740
+829,Driver,Mishra Tailors,5369957773,West Bengal,driving loading,8,1153
+830,Plumber,Gupta Builders,5913619399,Delhi,maintenance pipe_fitting fitting,6,1245
+831,Tailor,Tiwari Enterprises,5043321819,Gujarat,cutting embroidery,7,679
+832,Painter,Kumar Tailors,5499727875,Maharashtra,painting polishing plastering,6,1188
+833,Tailor,Rathore Builders,5699854353,Rajasthan,alteration cutting,3,848
+834,Mason,Mishra Tailors,5369957773,West Bengal,plastering loading,8,889
+835,Domestic Helper,Jha Industries,5467065627,Haryana,cleaning child_care,4,762
+836,Plumber,Mandal Logistics,5987769453,Uttar Pradesh,maintenance repair fitting,8,737
+837,Carpenter,Shah Hotel,5916697848,Delhi,polishing woodwork furniture,3,1105
+838,Tailor,Gupta Tailors,5082400842,West Bengal,cutting stitching embroidery,1,615
+839,Domestic Helper,Pandey Services,5814893252,Delhi,cleaning child_care cooking,0,733
+840,Carpenter,Yadav Industries,5164752553,Rajasthan,woodwork polishing,3,731
+841,Farm Worker,Meena Builders,5434558122,Bihar,loading harvesting,8,513
+842,Construction Worker,Mandal Contractors,5449353487,Rajasthan,painting loading masonry,8,1029
+843,Security Guard,Ali Home Services,5317810801,Bihar,security reporting night_duty,8,462
+844,Delivery Rider,Sharma Home Services,5127484677,Bihar,driving delivery,3,494
+845,Tailor,Rathore Securities,5701543039,Uttar Pradesh,stitching embroidery,0,1017
+846,Farm Worker,Chauhan Constructions,5983930103,Uttar Pradesh,harvesting sowing loading,3,546
+847,Painter,Thakur Agro,5842513542,West Bengal,polishing plastering painting,0,782
+848,Mechanic,Ali Agro,5618324210,Haryana,engine_repair maintenance,8,679
+849,Carpenter,Yadav Industries,5164752553,Rajasthan,woodwork fitting,5,592
+850,Cleaner,Khan Home Services,5940265423,Maharashtra,sweeping washing,1,513
+851,Tailor,Das Tailors,5823662994,Gujarat,embroidery stitching,8,1040
+852,Construction Worker,Gupta Tailors,5082400842,West Bengal,loading painting masonry,5,1181
+853,Mechanic,Mishra Tailors,5369957773,West Bengal,maintenance vehicle_repair wiring,2,850
+854,Welder,Rathore Constructions,5699016272,Delhi,welding cutting fitting,3,573
+855,Security Guard,Gupta Enterprises,5607337543,Bihar,security monitoring,6,475
+856,Warehouse Helper,Rawat Hotel,5159514846,Maharashtra,packing cleaning stock_handling,5,505
+857,Plumber,Rawat Hotel,5159514846,Maharashtra,pipe_fitting fitting,2,1248
+858,Cook,Chauhan Constructions,5983930103,Uttar Pradesh,cleaning cooking,2,953
+859,Delivery Rider,Shah Hotel,5916697848,Delhi,driving loading,2,363
+860,Cleaner,Meena Contractors,5639821465,Rajasthan,waste_handling washing,7,346
+861,Painter,Mishra Traders,5913341232,Uttar Pradesh,painting plastering,8,1164
+862,Carpenter,Yadav Tailors,5363495788,Maharashtra,fitting woodwork polishing,7,482
+863,Cleaner,Ali Home Services,5317810801,Bihar,cleaning sweeping,8,654
+864,Welder,Ali Motors,5537556464,Uttar Pradesh,fitting welding fabrication,7,1003
+865,Warehouse Helper,Gupta Builders,5913619399,Delhi,stock_handling loading packing,1,760
+866,Delivery Rider,Jha Motors,5320163287,Delhi,navigation loading,0,489
+867,Plumber,Sharma Home Services,5127484677,Bihar,pipe_fitting repair,1,598
+868,Cleaner,Prasad Warehousing,5672423884,Gujarat,cleaning sweeping,8,629
+869,Tailor,Rathore Contractors,5322602563,Rajasthan,embroidery stitching cutting,8,893
+870,Driver,Kushwaha Services,5419049663,Uttar Pradesh,loading driving vehicle_repair,3,459
+871,Welder,Yadav Industries,5164752553,Rajasthan,cutting welding fitting,2,1057
+872,Mechanic,Jha Industries,5467065627,Haryana,engine_repair wiring,5,603
+873,Welder,Rathore Securities,5701543039,Uttar Pradesh,fabrication cutting fitting,5,1316
+874,Warehouse Helper,Saini Motors,5532871012,Haryana,loading cleaning stock_handling,0,817
+875,Domestic Helper,Das Warehousing,5190229413,Uttar Pradesh,cleaning washing,6,439
+876,Tailor,Gupta Tailors,5082400842,West Bengal,stitching cutting,5,577
+877,Carpenter,Mishra Traders,5913341232,Uttar Pradesh,fitting woodwork,3,1082
+878,Delivery Rider,Thakur Agro,5842513542,West Bengal,loading delivery,6,983
+879,Plumber,Jha Home Services,5429671756,Maharashtra,repair pipe_fitting maintenance,4,1096
+880,Plumber,Pandey Services,5814893252,Delhi,pipe_fitting maintenance,4,1127
+881,Warehouse Helper,Chauhan Enterprises,5256746807,Uttar Pradesh,stock_handling packing,7,897
+882,Painter,Sharma Constructions,5947775204,West Bengal,plastering wall_putty painting,7,1033
+883,Cook,Prasad Agro,5465787133,Uttar Pradesh,cooking cleaning kitchen_help,1,414
+884,Delivery Rider,Das Contractors,5475107991,Uttar Pradesh,delivery loading,0,445
+885,Delivery Rider,Ali Motors,5537556464,Uttar Pradesh,navigation driving,3,933
+886,Domestic Helper,Thakur Tailors,5980841241,Uttar Pradesh,cooking washing cleaning,7,799
+887,Welder,Rathore Contractors,5322602563,Rajasthan,fabrication fitting,7,795
+888,Tailor,Mishra Traders,5913341232,Uttar Pradesh,cutting stitching embroidery,4,1102
+889,Plumber,Gupta Tailors,5082400842,West Bengal,pipe_fitting maintenance repair,4,1219
+890,Cleaner,Sharma Builders,5615594078,Uttar Pradesh,waste_handling sweeping washing,0,731
+891,Electrician,Yadav Warehousing,5182278248,Gujarat,wiring maintenance fitting,7,531
+892,Tailor,Pandey Agro,5136783777,Delhi,alteration stitching,1,716
+893,Security Guard,Prasad Warehousing,5672423884,Gujarat,reporting night_duty monitoring,1,680
+894,Cleaner,Kumar Enterprises,5429401965,Maharashtra,sweeping washing,1,735
+895,Security Guard,Das Constructions,5967054668,Bihar,night_duty monitoring security,1,713
+896,Welder,Ansari Agro,5166587603,Gujarat,fitting cutting,2,796
+897,Security Guard,Patel Enterprises,5693406088,Bihar,security reporting night_duty,2,780
+898,Carpenter,Ansari Builders,5928327648,Bihar,polishing fitting,7,1253
+899,Welder,Khan Warehousing,5631165667,Delhi,fitting cutting,0,758
+900,Delivery Rider,Singh Builders,5640052427,Gujarat,delivery driving loading,4,599
+901,Cleaner,Sharma Home Services,5127484677,Bihar,waste_handling washing cleaning,5,465
+902,Cook,Yadav Industries,5164752553,Rajasthan,kitchen_help washing cooking,0,1090
+903,Plumber,Meena Tailors,5687234309,Delhi,pipe_fitting fitting,4,640
+904,Plumber,Rathore Logistics,5013990490,Haryana,pipe_fitting fitting,8,604
+905,Mechanic,Thakur Agro,5842513542,West Bengal,maintenance engine_repair,6,786
+906,Welder,Mandal Logistics,5987769453,Uttar Pradesh,cutting fabrication,1,1138
+907,Delivery Rider,Mandal Securities,5009788208,Uttar Pradesh,loading navigation,5,755
+908,Cleaner,Kumar Tailors,5499727875,Maharashtra,cleaning washing sweeping,8,625
+909,Mechanic,Mandal Logistics,5987769453,Uttar Pradesh,maintenance vehicle_repair engine_repair,8,997
+910,Farm Worker,Mishra Tailors,5369957773,West Bengal,sowing harvesting,6,756
+911,Warehouse Helper,Yadav Industries,5164752553,Rajasthan,packing cleaning,3,651
+912,Mechanic,Gupta Constructions,5679740344,West Bengal,wiring vehicle_repair engine_repair,8,1273
+913,Warehouse Helper,Yadav Securities,5067165726,Haryana,stock_handling packing,3,772
+914,Welder,Jha Constructions,5805310033,Delhi,cutting fabrication fitting,0,851
+915,Painter,Das Contractors,5475107991,Uttar Pradesh,polishing plastering wall_putty,8,621
+916,Security Guard,Saini Motors,5532871012,Haryana,monitoring security,3,1034
+917,Cook,Yadav Industries,5164752553,Rajasthan,cleaning washing kitchen_help,7,401
+918,Painter,Ansari Builders,5928327648,Bihar,painting wall_putty plastering,6,676
+919,Electrician,Ansari Builders,5928327648,Bihar,wiring repair,3,675
+920,Security Guard,Ansari Builders,5928327648,Bihar,security night_duty monitoring,4,410
+921,Delivery Rider,Yadav Warehousing,5182278248,Gujarat,navigation loading,5,487
+922,Domestic Helper,Meena Contractors,5639821465,Rajasthan,cooking child_care,5,744
+923,Painter,Mandal Logistics,5987769453,Uttar Pradesh,plastering polishing painting,5,1067
+924,Cleaner,Gupta Enterprises,5607337543,Bihar,washing waste_handling,7,333
+925,Construction Worker,Rathore Contractors,5322602563,Rajasthan,painting plastering,5,613
+926,Construction Worker,Thakur Tailors,5980841241,Uttar Pradesh,masonry loading painting,6,950
+927,Mason,Mishra Traders,5913341232,Uttar Pradesh,masonry loading plastering,0,689
+928,Warehouse Helper,Meena Builders,5434558122,Bihar,packing loading cleaning,6,642
+929,Warehouse Helper,Saini Motors,5532871012,Haryana,packing stock_handling,0,898
+930,Cook,Saini Industries,5149190586,Maharashtra,cleaning cooking kitchen_help,2,640
+931,Delivery Rider,Meena Enterprises,5746488771,Delhi,loading delivery navigation,3,625
+932,Cleaner,Verma Constructions,5037917693,Gujarat,cleaning sweeping waste_handling,8,575
+933,Delivery Rider,Prasad Warehousing,5672423884,Gujarat,delivery loading,7,475
+934,Delivery Rider,Mandal Services,5148951343,Bihar,delivery navigation,1,652
+935,Cook,Mandal Services,5148951343,Bihar,cleaning washing cooking,0,681
+936,Plumber,Tiwari Enterprises,5043321819,Gujarat,maintenance repair fitting,7,691
+937,Warehouse Helper,Singh Securities,5183473829,West Bengal,cleaning packing,5,858
+938,Domestic Helper,Das Contractors,5475107991,Uttar Pradesh,cooking child_care,3,363
+939,Mechanic,Meena Tailors,5687234309,Delhi,engine_repair maintenance,0,784
+940,Plumber,Kushwaha Services,5419049663,Uttar Pradesh,maintenance pipe_fitting fitting,4,1267
+941,Security Guard,Prasad Warehousing,5672423884,Gujarat,reporting night_duty monitoring,4,956
+942,Warehouse Helper,Prasad Warehousing,5672423884,Gujarat,stock_handling cleaning packing,6,470
+943,Tailor,Thakur Tailors,5980841241,Uttar Pradesh,embroidery stitching,5,765
+944,Construction Worker,Singh Builders,5640052427,Gujarat,masonry plastering painting,6,586
+945,Mechanic,Chauhan Enterprises,5256746807,Uttar Pradesh,maintenance engine_repair wiring,8,467
+946,Tailor,Meena Contractors,5639821465,Rajasthan,stitching cutting,5,537
+947,Tailor,Shah Securities,5030564139,Maharashtra,embroidery cutting,7,612
+948,Warehouse Helper,Khan Home Services,5940265423,Maharashtra,loading cleaning packing,5,747
+949,Mechanic,Thakur Agro,5842513542,West Bengal,maintenance wiring,1,805
+950,Cleaner,Gupta Enterprises,5607337543,Bihar,cleaning washing sweeping,8,253
+951,Domestic Helper,Shah Enterprises,5845146270,Rajasthan,child_care cooking,5,442
+952,Construction Worker,Mandal Warehousing,5498941343,Maharashtra,painting loading,5,743
+953,Driver,Prasad Warehousing,5672423884,Gujarat,vehicle_repair driving navigation,1,664
+954,Cleaner,Jha Motors,5320163287,Delhi,sweeping waste_handling washing,8,373
+955,Carpenter,Gupta Builders,5913619399,Delhi,polishing furniture,6,1046
+956,Construction Worker,Meena Enterprises,5746488771,Delhi,plastering loading masonry,0,557
+957,Domestic Helper,Jha Motors,5320163287,Delhi,washing cooking,7,576
+958,Cook,Saini Industries,5149190586,Maharashtra,cleaning washing cooking,5,966
+959,Tailor,Prasad Agro,5465787133,Uttar Pradesh,stitching cutting embroidery,6,890
+960,Painter,Shah Hotel,5916697848,Delhi,wall_putty polishing,5,522
+961,Mechanic,Khan Warehousing,5631165667,Delhi,vehicle_repair wiring,0,959
+962,Security Guard,Rathore Constructions,5699016272,Delhi,security night_duty monitoring,8,598
+963,Welder,Pandey Fabrication,5977034824,West Bengal,fabrication welding fitting,3,855
+964,Warehouse Helper,Pandey Fabrication,5977034824,West Bengal,cleaning stock_handling,0,302
+965,Cook,Ansari Warehousing,5109324808,Gujarat,cooking washing,2,941
+966,Electrician,Singh Motors,5513338726,Haryana,fitting wiring repair,6,664
+967,Welder,Gupta Constructions,5679740344,West Bengal,fabrication cutting welding,5,1080
+968,Painter,Pandey Services,5814893252,Delhi,wall_putty polishing painting,4,452
+969,Driver,Shah Hotel,5916697848,Delhi,driving vehicle_repair navigation,6,625
+970,Tailor,Thakur Hotel,5999386774,Gujarat,cutting stitching,4,844
+971,Delivery Rider,Gupta Builders,5913619399,Delhi,driving navigation loading,1,534
+972,Delivery Rider,Patel Securities,5574443135,Uttar Pradesh,driving delivery navigation,1,579
+973,Welder,Das Warehousing,5190229413,Uttar Pradesh,welding cutting fitting,3,1054
+974,Tailor,Verma Constructions,5037917693,Gujarat,embroidery cutting alteration,1,760
+975,Farm Worker,Kumar Agro,5654145868,Maharashtra,sowing irrigation harvesting,3,322
+976,Tailor,Kumar Enterprises,5429401965,Maharashtra,embroidery alteration,1,465
+977,Domestic Helper,Das Warehousing,5190229413,Uttar Pradesh,washing cleaning cooking,6,267
+978,Construction Worker,Mishra Traders,5913341232,Uttar Pradesh,masonry loading painting,8,433
+979,Welder,Chauhan Enterprises,5256746807,Uttar Pradesh,cutting welding,2,1234
+980,Cook,Rathore Builders,5699854353,Rajasthan,cleaning washing,5,981
+981,Carpenter,Pandey Agro,5136783777,Delhi,polishing fitting woodwork,6,1323
+982,Mason,Prasad Agro,5465787133,Uttar Pradesh,masonry tile_work,8,809
+983,Electrician,Thakur Hotel,5999386774,Gujarat,fitting wiring repair,0,602
+984,Driver,Sharma Constructions,5947775204,West Bengal,vehicle_repair driving,1,776
+985,Welder,Singh Motors,5513338726,Haryana,cutting fitting,8,1024
+986,Cleaner,Ansari Builders,5928327648,Bihar,sweeping washing cleaning,2,584
+987,Tailor,Gupta Enterprises,5607337543,Bihar,cutting stitching embroidery,4,848
+988,Carpenter,Meena Enterprises,5746488771,Delhi,fitting polishing woodwork,5,1142
+989,Construction Worker,Ansari Builders,5928327648,Bihar,masonry painting loading,0,725
+990,Driver,Chauhan Enterprises,5256746807,Uttar Pradesh,navigation loading,1,422
+991,Cleaner,Thakur Tailors,5980841241,Uttar Pradesh,washing cleaning sweeping,2,422
+992,Cleaner,Rathore Contractors,5322602563,Rajasthan,sweeping waste_handling washing,4,508
+993,Electrician,Saini Industries,5149190586,Maharashtra,fitting repair,6,1005
+994,Electrician,Ali Home Services,5317810801,Bihar,fitting wiring,7,503
+995,Farm Worker,Jha Constructions,5805310033,Delhi,sowing irrigation loading,0,390
+996,Warehouse Helper,Gupta Constructions,5679740344,West Bengal,packing stock_handling,1,577
+997,Painter,Kumar Tailors,5499727875,Maharashtra,wall_putty painting,7,1044
+998,Warehouse Helper,Khan Warehousing,5631165667,Delhi,loading packing stock_handling,4,376
+999,Plumber,Prasad Agro,5465787133,Uttar Pradesh,maintenance fitting repair,4,1080
+1000,Tailor,Ali Agro,5618324210,Haryana,stitching embroidery cutting,4,909
+1001,Cook,Mandal Services,5148951343,Bihar,washing kitchen_help cooking,0,341
+1002,Warehouse Helper,Sharma Builders,5615594078,Uttar Pradesh,packing cleaning loading,1,618
+1003,Domestic Helper,Kumar Agro,5654145868,Maharashtra,cooking child_care cleaning,4,815
+1004,Mason,Mishra Traders,5913341232,Uttar Pradesh,masonry tile_work,0,1035
+1005,Construction Worker,Pandey Agro,5136783777,Delhi,plastering masonry,2,1015
+1006,Construction Worker,Meena Tailors,5687234309,Delhi,masonry plastering,3,536
+1007,Mason,Thakur Hotel,5999386774,Gujarat,masonry loading,1,1313
+1008,Welder,Das Warehousing,5190229413,Uttar Pradesh,fitting cutting,3,1309
+1009,Mechanic,Kushwaha Services,5419049663,Uttar Pradesh,engine_repair maintenance vehicle_repair,5,1397
+1010,Painter,Jha Constructions,5805310033,Delhi,painting plastering,0,821
+1011,Electrician,Gupta Constructions,5679740344,West Bengal,wiring maintenance repair,5,693
+1012,Mechanic,Chauhan Enterprises,5256746807,Uttar Pradesh,wiring engine_repair maintenance,5,752
+1013,Cook,Mandal Logistics,5987769453,Uttar Pradesh,cleaning washing cooking,7,829
+1014,Driver,Jha Home Services,5429671756,Maharashtra,vehicle_repair loading driving,5,858
+1015,Domestic Helper,Jha Securities,5273545494,Delhi,cleaning washing cooking,5,384
+1016,Warehouse Helper,Khan Home Services,5940265423,Maharashtra,packing cleaning,6,346
+1017,Welder,Saini Motors,5532871012,Haryana,cutting fitting,8,487
+1018,Tailor,Das Warehousing,5190229413,Uttar Pradesh,embroidery alteration stitching,1,323
+1019,Mechanic,Meena Builders,5434558122,Bihar,wiring maintenance engine_repair,8,929
+1020,Tailor,Saini Motors,5532871012,Haryana,alteration cutting embroidery,3,498
+1021,Carpenter,Jha Industries,5467065627,Haryana,furniture fitting,2,870
+1022,Mechanic,Mandal Warehousing,5498941343,Maharashtra,maintenance vehicle_repair,4,1136
+1023,Domestic Helper,Das Warehousing,5190229413,Uttar Pradesh,washing cooking,4,507
+1024,Farm Worker,Shah Hotel,5916697848,Delhi,irrigation harvesting sowing,7,899
+1025,Tailor,Pandey Agro,5136783777,Delhi,embroidery cutting stitching,5,375
+1026,Mason,Kumar Tailors,5499727875,Maharashtra,tile_work masonry loading,6,1338
+1027,Cook,Chauhan Constructions,5983930103,Uttar Pradesh,cleaning washing kitchen_help,1,759
+1028,Welder,Rathore Contractors,5322602563,Rajasthan,cutting fabrication fitting,8,974
+1029,Delivery Rider,Singh Builders,5640052427,Gujarat,loading delivery navigation,6,385
+1030,Carpenter,Rathore Builders,5699854353,Rajasthan,fitting woodwork polishing,0,1348
+1031,Driver,Sharma Home Services,5127484677,Bihar,loading driving,3,1162
+1032,Mason,Singh Securities,5183473829,West Bengal,tile_work plastering,2,795
+1033,Construction Worker,Thakur Industries,5172788957,Gujarat,loading plastering masonry,1,667
+1034,Mason,Rathore Contractors,5322602563,Rajasthan,masonry loading,6,1118
+1035,Delivery Rider,Kumar Agro,5654145868,Maharashtra,loading navigation driving,7,1171
+1036,Cook,Das Builders,5849593103,Rajasthan,kitchen_help cooking cleaning,4,456
+1037,Electrician,Singh Securities,5183473829,West Bengal,repair fitting,5,1284
+1038,Warehouse Helper,Ansari Agro,5166587603,Gujarat,packing stock_handling,4,406
+1039,Cook,Kumar Enterprises,5429401965,Maharashtra,washing cleaning kitchen_help,0,437
+1040,Electrician,Patel Securities,5574443135,Uttar Pradesh,wiring maintenance fitting,1,1462
+1041,Construction Worker,Mandal Contractors,5449353487,Rajasthan,plastering loading masonry,4,1013
+1042,Tailor,Sharma Home Services,5127484677,Bihar,cutting alteration,1,444
+1043,Delivery Rider,Jha Securities,5273545494,Delhi,delivery navigation loading,3,392
+1044,Security Guard,Thakur Agro,5842513542,West Bengal,security reporting night_duty,0,469
+1045,Cleaner,Singh Securities,5183473829,West Bengal,sweeping waste_handling,5,532
+1046,Mason,Thakur Constructions,5112805982,Gujarat,loading tile_work,7,506
+1047,Mason,Gupta Tailors,5082400842,West Bengal,masonry loading plastering,8,638
+1048,Carpenter,Khan Warehousing,5631165667,Delhi,polishing fitting,1,1133
+1049,Painter,Jha Motors,5320163287,Delhi,polishing wall_putty,7,763
+1050,Farm Worker,Singh Motors,5513338726,Haryana,irrigation sowing,5,635
+1051,Plumber,Mishra Tailors,5369957773,West Bengal,repair fitting,5,1239
+1052,Tailor,Pandey Services,5814893252,Delhi,alteration cutting,5,846
+1053,Mechanic,Thakur Hotel,5999386774,Gujarat,maintenance vehicle_repair,2,1410
+1054,Painter,Gupta Constructions,5679740344,West Bengal,plastering painting,1,470
+1055,Carpenter,Ali Motors,5537556464,Uttar Pradesh,furniture fitting,1,620
+1056,Painter,Chauhan Logistics,5516808760,Bihar,plastering painting polishing,0,678
+1057,Security Guard,Rawat Hotel,5159514846,Maharashtra,night_duty reporting security,0,599
+1058,Mason,Shah Enterprises,5845146270,Rajasthan,masonry tile_work loading,4,1308
+1059,Welder,Jha Securities,5273545494,Delhi,cutting fitting welding,3,535
+1060,Cook,Rathore Constructions,5699016272,Delhi,kitchen_help cooking cleaning,5,1115
+1061,Driver,Mandal Contractors,5449353487,Rajasthan,loading driving navigation,2,437
+1062,Mechanic,Singh Constructions,5133890838,Gujarat,maintenance wiring,0,594
+1063,Tailor,Kushwaha Services,5419049663,Uttar Pradesh,stitching cutting,3,806
+1064,Welder,Khan Home Services,5940265423,Maharashtra,fitting fabrication welding,8,1468
+1065,Cook,Kumar Agro,5654145868,Maharashtra,washing kitchen_help cleaning,6,640
+1066,Domestic Helper,Meena Builders,5434558122,Bihar,cooking child_care,5,733
+1067,Carpenter,Ali Home Services,5317810801,Bihar,furniture woodwork,7,1341
+1068,Construction Worker,Prasad Agro,5465787133,Uttar Pradesh,painting loading,3,1170
+1069,Painter,Yadav Securities,5067165726,Haryana,wall_putty plastering,3,1011
+1070,Security Guard,Mandal Securities,5009788208,Uttar Pradesh,security reporting monitoring,2,806
+1071,Carpenter,Chauhan Enterprises,5256746807,Uttar Pradesh,polishing fitting woodwork,3,562
+1072,Construction Worker,Mandal Services,5148951343,Bihar,plastering masonry,8,435
+1073,Warehouse Helper,Khan Warehousing,5631165667,Delhi,stock_handling loading,3,748
+1074,Mason,Verma Constructions,5037917693,Gujarat,masonry loading,8,722
+1075,Cleaner,Ansari Warehousing,5109324808,Gujarat,washing cleaning sweeping,5,623
+1076,Driver,Shah Hotel,5916697848,Delhi,vehicle_repair loading navigation,4,1260
+1077,Painter,Singh Constructions,5133890838,Gujarat,plastering painting wall_putty,7,929
+1078,Mason,Thakur Hotel,5999386774,Gujarat,masonry loading,5,922
+1079,Mechanic,Gupta Hotel,5773602606,Rajasthan,wiring vehicle_repair engine_repair,6,1397
+1080,Welder,Sharma Home Services,5127484677,Bihar,fitting cutting,8,559
+1081,Construction Worker,Saini Industries,5149190586,Maharashtra,masonry plastering,7,1096
+1082,Farm Worker,Pandey Services,5814893252,Delhi,loading irrigation,5,532
+1083,Painter,Mandal Contractors,5449353487,Rajasthan,painting plastering,1,428
+1084,Delivery Rider,Kumar Enterprises,5429401965,Maharashtra,delivery loading,3,498
+1085,Plumber,Rathore Contractors,5322602563,Rajasthan,maintenance fitting pipe_fitting,5,700
+1086,Welder,Yadav Warehousing,5182278248,Gujarat,fitting fabrication,5,1008
+1087,Mason,Mandal Warehousing,5498941343,Maharashtra,loading tile_work plastering,0,1013
+1088,Cleaner,Shah Securities,5030564139,Maharashtra,sweeping washing,2,471
+1089,Delivery Rider,Chauhan Constructions,5983930103,Uttar Pradesh,driving navigation,7,356
+1090,Mason,Mandal Logistics,5987769453,Uttar Pradesh,plastering tile_work,0,1124
+1091,Delivery Rider,Saini Industries,5149190586,Maharashtra,driving navigation loading,0,575
+1092,Carpenter,Thakur Home Services,5277434873,Rajasthan,fitting furniture,3,547
+1093,Welder,Gupta Builders,5913619399,Delhi,fabrication fitting,6,597
+1094,Cook,Khan Home Services,5940265423,Maharashtra,cooking cleaning kitchen_help,3,660
+1095,Plumber,Thakur Hotel,5999386774,Gujarat,fitting pipe_fitting,4,1125
+1096,Construction Worker,Khan Home Services,5940265423,Maharashtra,painting masonry,2,959
+1097,Security Guard,Khan Warehousing,5631165667,Delhi,security night_duty,5,679
+1098,Cook,Rawat Hotel,5159514846,Maharashtra,washing cleaning,8,390
+1099,Cleaner,Ali Home Services,5317810801,Bihar,waste_handling cleaning,2,388
+1100,Farm Worker,Chauhan Constructions,5983930103,Uttar Pradesh,loading harvesting,6,728
+1101,Security Guard,Thakur Constructions,5112805982,Gujarat,reporting security night_duty,3,853
+1102,Tailor,Verma Traders,5450533158,Gujarat,cutting alteration stitching,5,619
+1103,Plumber,Thakur Tailors,5980841241,Uttar Pradesh,repair fitting,1,805
+1104,Security Guard,Ansari Agro,5166587603,Gujarat,monitoring security night_duty,5,988
+1105,Mechanic,Sharma Home Services,5127484677,Bihar,engine_repair maintenance,5,1152
+1106,Carpenter,Mishra Tailors,5369957773,West Bengal,polishing woodwork furniture,5,635
+1107,Plumber,Chauhan Enterprises,5256746807,Uttar Pradesh,repair fitting,6,787
+1108,Driver,Tiwari Enterprises,5043321819,Gujarat,navigation loading,6,489
+1109,Driver,Das Warehousing,5190229413,Uttar Pradesh,navigation vehicle_repair,4,1256
+1110,Security Guard,Chauhan Enterprises,5256746807,Uttar Pradesh,night_duty security,2,698
+1111,Painter,Kushwaha Services,5419049663,Uttar Pradesh,painting wall_putty,0,515
+1112,Welder,Jha Motors,5320163287,Delhi,fitting fabrication welding,6,1472
+1113,Tailor,Thakur Tailors,5980841241,Uttar Pradesh,embroidery alteration stitching,6,456
+1114,Domestic Helper,Khan Warehousing,5631165667,Delhi,cleaning child_care washing,8,643
+1115,Domestic Helper,Thakur Home Services,5277434873,Rajasthan,cooking washing,7,245
+1116,Tailor,Gupta Builders,5913619399,Delhi,cutting alteration,0,453
+1117,Plumber,Kumar Enterprises,5429401965,Maharashtra,pipe_fitting maintenance,4,1253
+1118,Driver,Shah Enterprises,5845146270,Rajasthan,driving loading vehicle_repair,0,1125
+1119,Plumber,Sharma Home Services,5127484677,Bihar,maintenance repair,0,608
+1120,Driver,Gupta Enterprises,5607337543,Bihar,vehicle_repair loading,2,411
+1121,Welder,Rathore Logistics,5013990490,Haryana,cutting welding fabrication,0,1173
+1122,Electrician,Mandal Securities,5009788208,Uttar Pradesh,repair fitting maintenance,0,510
+1123,Cleaner,Gupta Builders,5913619399,Delhi,sweeping cleaning waste_handling,0,299
+1124,Security Guard,Kushwaha Services,5419049663,Uttar Pradesh,security monitoring,5,360
+1125,Cook,Das Tailors,5823662994,Gujarat,washing cleaning kitchen_help,1,518
+1126,Delivery Rider,Saini Motors,5532871012,Haryana,driving navigation,6,1100
+1127,Tailor,Jha Securities,5273545494,Delhi,embroidery stitching,3,759
+1128,Carpenter,Mishra Traders,5913341232,Uttar Pradesh,woodwork furniture polishing,4,1189
+1129,Painter,Gupta Enterprises,5607337543,Bihar,painting wall_putty plastering,1,917
+1130,Welder,Ali Motors,5537556464,Uttar Pradesh,welding fitting fabrication,0,1248
+1131,Cleaner,Mandal Warehousing,5498941343,Maharashtra,waste_handling sweeping,1,408
+1132,Delivery Rider,Ali Agro,5618324210,Haryana,navigation delivery driving,1,983
+1133,Welder,Yadav Securities,5067165726,Haryana,fabrication cutting welding,8,1036
+1134,Security Guard,Patel Enterprises,5693406088,Bihar,night_duty monitoring security,1,856
+1135,Welder,Das Tailors,5823662994,Gujarat,welding fabrication fitting,5,1288
+1136,Driver,Rathore Logistics,5013990490,Haryana,loading driving navigation,5,678
+1137,Security Guard,Prasad Agro,5465787133,Uttar Pradesh,security reporting,5,503
+1138,Welder,Mandal Logistics,5987769453,Uttar Pradesh,cutting fabrication,0,490
+1139,Cook,Mandal Logistics,5987769453,Uttar Pradesh,cleaning kitchen_help,2,614
+1140,Tailor,Mandal Securities,5009788208,Uttar Pradesh,cutting embroidery,1,985
+1141,Plumber,Das Contractors,5475107991,Uttar Pradesh,fitting repair,3,723
+1142,Driver,Prasad Agro,5465787133,Uttar Pradesh,vehicle_repair navigation loading,7,452
+1143,Tailor,Meena Builders,5434558122,Bihar,cutting stitching,5,906
+1144,Mason,Ansari Warehousing,5109324808,Gujarat,tile_work plastering loading,2,1159
+1145,Mason,Thakur Tailors,5980841241,Uttar Pradesh,tile_work loading,1,860
+1146,Security Guard,Singh Constructions,5133890838,Gujarat,night_duty security,8,440
+1147,Mechanic,Chauhan Enterprises,5256746807,Uttar Pradesh,wiring engine_repair vehicle_repair,7,1259
+1148,Delivery Rider,Thakur Hotel,5999386774,Gujarat,loading navigation driving,5,938
+1149,Plumber,Singh Securities,5183473829,West Bengal,fitting pipe_fitting maintenance,4,1254
+1150,Delivery Rider,Rathore Builders,5699854353,Rajasthan,delivery loading driving,2,393
+1151,Electrician,Kumar Tailors,5499727875,Maharashtra,fitting repair maintenance,7,877
+1152,Construction Worker,Yadav Warehousing,5182278248,Gujarat,painting loading masonry,6,918
+1153,Warehouse Helper,Ansari Agro,5166587603,Gujarat,stock_handling packing,1,881
+1154,Cook,Verma Constructions,5037917693,Gujarat,cooking cleaning kitchen_help,7,474
+1155,Domestic Helper,Yadav Warehousing,5182278248,Gujarat,cleaning cooking washing,5,492
+1156,Mechanic,Rawat Hotel,5159514846,Maharashtra,vehicle_repair wiring,0,625
+1157,Delivery Rider,Das Warehousing,5190229413,Uttar Pradesh,driving loading,5,883
+1158,Farm Worker,Ansari Builders,5928327648,Bihar,irrigation sowing,4,571
+1159,Plumber,Mishra Traders,5913341232,Uttar Pradesh,maintenance repair,5,1136
+1160,Electrician,Yadav Tailors,5363495788,Maharashtra,fitting wiring,5,1254
+1161,Warehouse Helper,Ansari Builders,5928327648,Bihar,cleaning packing stock_handling,2,359
+1162,Carpenter,Meena Enterprises,5746488771,Delhi,furniture fitting polishing,3,1283
+1163,Painter,Kumar Tailors,5499727875,Maharashtra,painting wall_putty polishing,6,753
+1164,Carpenter,Prasad Warehousing,5672423884,Gujarat,polishing woodwork furniture,7,1100
+1165,Warehouse Helper,Rawat Hotel,5159514846,Maharashtra,packing loading,0,662
+1166,Painter,Thakur Constructions,5112805982,Gujarat,plastering wall_putty,0,919
+1167,Mechanic,Thakur Hotel,5999386774,Gujarat,maintenance wiring,2,826
+1168,Cleaner,Khan Warehousing,5631165667,Delhi,waste_handling washing cleaning,4,625
+1169,Tailor,Jha Securities,5273545494,Delhi,alteration embroidery stitching,5,951
+1170,Cleaner,Khan Contractors,5719374529,Uttar Pradesh,sweeping washing,5,510
+1171,Tailor,Shah Securities,5030564139,Maharashtra,embroidery stitching,6,463
+1172,Plumber,Gupta Hotel,5773602606,Rajasthan,maintenance pipe_fitting,7,1003
+1173,Welder,Gupta Enterprises,5607337543,Bihar,fitting welding,0,508
+1174,Security Guard,Shah Enterprises,5845146270,Rajasthan,night_duty monitoring security,2,378
+1175,Tailor,Das Builders,5849593103,Rajasthan,alteration stitching,7,722
+1176,Security Guard,Saini Motors,5532871012,Haryana,reporting monitoring security,4,690
+1177,Plumber,Singh Builders,5640052427,Gujarat,repair pipe_fitting,1,690
+1178,Cleaner,Rathore Securities,5701543039,Uttar Pradesh,sweeping waste_handling,3,258
+1179,Warehouse Helper,Das Constructions,5967054668,Bihar,cleaning loading,1,437
+1180,Delivery Rider,Gupta Tailors,5082400842,West Bengal,driving navigation delivery,1,603
+1181,Driver,Thakur Hotel,5999386774,Gujarat,navigation vehicle_repair,8,647
+1182,Plumber,Das Tailors,5823662994,Gujarat,fitting maintenance pipe_fitting,0,714
+1183,Construction Worker,Shah Hotel,5916697848,Delhi,plastering loading,4,1010
+1184,Warehouse Helper,Singh Constructions,5133890838,Gujarat,cleaning packing,5,509
+1185,Tailor,Yadav Tailors,5363495788,Maharashtra,alteration cutting embroidery,1,540
+1186,Delivery Rider,Ansari Builders,5928327648,Bihar,navigation driving,3,451
+1187,Plumber,Sharma Builders,5615594078,Uttar Pradesh,pipe_fitting maintenance fitting,2,729
+1188,Cleaner,Singh Securities,5183473829,West Bengal,cleaning waste_handling sweeping,4,445
+1189,Security Guard,Pandey Fabrication,5977034824,West Bengal,monitoring security night_duty,8,766
+1190,Security Guard,Mishra Tailors,5369957773,West Bengal,night_duty monitoring,5,324
+1191,Carpenter,Rathore Contractors,5322602563,Rajasthan,polishing furniture woodwork,5,648
+1192,Delivery Rider,Das Warehousing,5190229413,Uttar Pradesh,loading navigation delivery,1,774
+1193,Electrician,Mandal Securities,5009788208,Uttar Pradesh,maintenance repair wiring,1,500
+1194,Cleaner,Gupta Hotel,5773602606,Rajasthan,washing waste_handling cleaning,6,484
+1195,Construction Worker,Rathore Securities,5701543039,Uttar Pradesh,painting loading,7,879
+1196,Painter,Khan Contractors,5719374529,Uttar Pradesh,wall_putty plastering polishing,4,810
+1197,Mason,Das Contractors,5475107991,Uttar Pradesh,plastering tile_work masonry,1,1033
+1198,Cleaner,Kushwaha Services,5419049663,Uttar Pradesh,sweeping washing cleaning,7,284
+1199,Electrician,Jha Constructions,5805310033,Delhi,fitting repair wiring,0,1417
+1200,Driver,Kumar Agro,5654145868,Maharashtra,loading navigation vehicle_repair,6,788
+1201,Warehouse Helper,Sharma Builders,5615594078,Uttar Pradesh,loading cleaning packing,7,433
+1202,Painter,Pandey Fabrication,5977034824,West Bengal,wall_putty polishing plastering,1,571
+1203,Delivery Rider,Das Warehousing,5190229413,Uttar Pradesh,navigation driving loading,0,1029
+1204,Construction Worker,Das Builders,5849593103,Rajasthan,painting plastering,6,888
+1205,Domestic Helper,Saini Industries,5149190586,Maharashtra,child_care cleaning,7,309
+1206,Security Guard,Jha Industries,5467065627,Haryana,monitoring night_duty security,3,754
+1207,Tailor,Jha Home Services,5429671756,Maharashtra,embroidery stitching alteration,4,732
+1208,Plumber,Gupta Hotel,5773602606,Rajasthan,maintenance fitting repair,6,1050
+1209,Farm Worker,Thakur Constructions,5112805982,Gujarat,sowing harvesting,4,459
+1210,Mechanic,Jha Industries,5467065627,Haryana,vehicle_repair wiring,1,1189
+1211,Domestic Helper,Yadav Tailors,5363495788,Maharashtra,cooking child_care,1,753
+1212,Tailor,Mishra Traders,5913341232,Uttar Pradesh,stitching cutting alteration,5,978
+1213,Construction Worker,Kumar Agro,5654145868,Maharashtra,loading plastering painting,4,613
+1214,Electrician,Sharma Builders,5615594078,Uttar Pradesh,wiring fitting,1,745
+1215,Electrician,Pandey Fabrication,5977034824,West Bengal,fitting repair maintenance,4,665
+1216,Welder,Jha Home Services,5429671756,Maharashtra,welding fabrication fitting,7,810
+1217,Welder,Thakur Agro,5842513542,West Bengal,fitting fabrication,1,788
+1218,Plumber,Mandal Logistics,5987769453,Uttar Pradesh,fitting maintenance pipe_fitting,5,912
+1219,Tailor,Pandey Fabrication,5977034824,West Bengal,embroidery cutting stitching,3,764
+1220,Cook,Shah Hotel,5916697848,Delhi,kitchen_help cleaning,1,598
+1221,Mason,Singh Constructions,5133890838,Gujarat,loading tile_work,4,1097
+1222,Electrician,Verma Traders,5450533158,Gujarat,wiring maintenance fitting,7,652
+1223,Tailor,Mandal Logistics,5987769453,Uttar Pradesh,embroidery alteration,6,678
+1224,Security Guard,Kumar Agro,5654145868,Maharashtra,security monitoring reporting,4,355
+1225,Construction Worker,Shah Enterprises,5845146270,Rajasthan,masonry plastering,8,999
+1226,Mechanic,Thakur Home Services,5277434873,Rajasthan,engine_repair vehicle_repair wiring,6,928
+1227,Security Guard,Saini Motors,5532871012,Haryana,night_duty reporting,0,579
+1228,Cleaner,Gupta Hotel,5773602606,Rajasthan,cleaning washing,4,429
+1229,Delivery Rider,Shah Securities,5030564139,Maharashtra,loading navigation,1,637
+1230,Electrician,Ali Motors,5537556464,Uttar Pradesh,wiring fitting,6,1123
+1231,Domestic Helper,Prasad Warehousing,5672423884,Gujarat,washing cooking child_care,1,498
+1232,Security Guard,Ansari Warehousing,5109324808,Gujarat,reporting monitoring security,0,910
+1233,Warehouse Helper,Jha Industries,5467065627,Haryana,loading stock_handling cleaning,0,347
+1234,Security Guard,Rathore Builders,5699854353,Rajasthan,night_duty reporting,0,502
+1235,Mechanic,Patel Securities,5574443135,Uttar Pradesh,engine_repair wiring maintenance,3,1343
+1236,Electrician,Prasad Agro,5465787133,Uttar Pradesh,fitting wiring repair,6,653
+1237,Delivery Rider,Jha Home Services,5429671756,Maharashtra,delivery driving navigation,5,530
+1238,Mechanic,Patel Enterprises,5693406088,Bihar,wiring maintenance engine_repair,4,534
+1239,Painter,Thakur Hotel,5999386774,Gujarat,polishing painting wall_putty,0,651
+1240,Painter,Gupta Tailors,5082400842,West Bengal,wall_putty painting,2,673
+1241,Plumber,Singh Builders,5640052427,Gujarat,maintenance pipe_fitting,8,932
+1242,Driver,Mandal Warehousing,5498941343,Maharashtra,navigation driving vehicle_repair,4,435
+1243,Farm Worker,Yadav Industries,5164752553,Rajasthan,loading irrigation,3,400
+1244,Construction Worker,Das Constructions,5967054668,Bihar,painting plastering loading,7,813
+1245,Cleaner,Kushwaha Services,5419049663,Uttar Pradesh,cleaning washing,1,254
+1246,Welder,Thakur Constructions,5112805982,Gujarat,welding fitting cutting,2,997
+1247,Cook,Verma Traders,5450533158,Gujarat,cleaning cooking washing,7,1048
+1248,Cook,Shah Hotel,5916697848,Delhi,washing cleaning,8,846
+1249,Driver,Das Tailors,5823662994,Gujarat,driving loading navigation,4,535
+1250,Cook,Patel Enterprises,5693406088,Bihar,kitchen_help washing,4,682
+1251,Carpenter,Thakur Industries,5172788957,Gujarat,woodwork furniture,1,690
+1252,Carpenter,Patel Enterprises,5693406088,Bihar,woodwork fitting furniture,5,554
+1253,Tailor,Das Constructions,5967054668,Bihar,cutting stitching,1,1112
+1254,Domestic Helper,Gupta Tailors,5082400842,West Bengal,cooking cleaning,7,646
+1255,Delivery Rider,Ansari Agro,5166587603,Gujarat,loading delivery,5,573
+1256,Construction Worker,Yadav Securities,5067165726,Haryana,loading masonry plastering,4,1126
+1257,Domestic Helper,Ali Motors,5537556464,Uttar Pradesh,child_care cooking washing,0,405
+1258,Tailor,Kushwaha Services,5419049663,Uttar Pradesh,alteration embroidery cutting,5,367
+1259,Driver,Chauhan Enterprises,5256746807,Uttar Pradesh,driving navigation vehicle_repair,3,527
+1260,Tailor,Yadav Securities,5067165726,Haryana,cutting alteration,2,1067
+1261,Tailor,Mishra Traders,5913341232,Uttar Pradesh,alteration embroidery,1,946
+1262,Cook,Mandal Contractors,5449353487,Rajasthan,washing cooking,1,862
+1263,Painter,Saini Motors,5532871012,Haryana,wall_putty painting plastering,2,709
+1264,Security Guard,Jha Home Services,5429671756,Maharashtra,security night_duty,7,981
+1265,Domestic Helper,Singh Motors,5513338726,Haryana,cooking child_care cleaning,1,568
+1266,Tailor,Mandal Securities,5009788208,Uttar Pradesh,embroidery cutting alteration,2,921
+1267,Warehouse Helper,Yadav Securities,5067165726,Haryana,cleaning loading,7,390
+1268,Warehouse Helper,Gupta Tailors,5082400842,West Bengal,cleaning packing,2,845
+1269,Painter,Prasad Warehousing,5672423884,Gujarat,polishing plastering,0,976
+1270,Cleaner,Yadav Warehousing,5182278248,Gujarat,waste_handling sweeping,3,522
+1271,Tailor,Sharma Home Services,5127484677,Bihar,cutting embroidery alteration,3,648
+1272,Welder,Sharma Home Services,5127484677,Bihar,cutting fabrication fitting,7,1071
+1273,Plumber,Thakur Agro,5842513542,West Bengal,maintenance pipe_fitting repair,8,691
+1274,Driver,Jha Industries,5467065627,Haryana,vehicle_repair loading,6,671
+1275,Painter,Jha Constructions,5805310033,Delhi,plastering polishing wall_putty,7,798
+1276,Cleaner,Das Warehousing,5190229413,Uttar Pradesh,washing waste_handling cleaning,5,724
+1277,Driver,Meena Contractors,5639821465,Rajasthan,vehicle_repair driving,4,1053
+1278,Delivery Rider,Thakur Hotel,5999386774,Gujarat,navigation driving,7,536
+1279,Mechanic,Chauhan Logistics,5516808760,Bihar,wiring engine_repair vehicle_repair,5,1202
+1280,Painter,Singh Builders,5640052427,Gujarat,painting wall_putty plastering,8,1102
+1281,Cook,Khan Contractors,5719374529,Uttar Pradesh,kitchen_help washing cooking,7,1048
+1282,Domestic Helper,Yadav Tailors,5363495788,Maharashtra,washing child_care,4,444
+1283,Tailor,Sharma Constructions,5947775204,West Bengal,embroidery alteration stitching,0,1087
+1284,Farm Worker,Jha Home Services,5429671756,Maharashtra,loading sowing,5,862
+1285,Electrician,Kumar Enterprises,5429401965,Maharashtra,wiring fitting,6,1327
+1286,Warehouse Helper,Mandal Services,5148951343,Bihar,cleaning loading,5,783
+1287,Mason,Singh Motors,5513338726,Haryana,loading tile_work,1,1103
+1288,Warehouse Helper,Ali Agro,5618324210,Haryana,cleaning loading,6,590
+1289,Mechanic,Rathore Constructions,5699016272,Delhi,vehicle_repair engine_repair,6,526
+1290,Carpenter,Ansari Warehousing,5109324808,Gujarat,furniture polishing woodwork,7,1105
+1291,Plumber,Das Builders,5849593103,Rajasthan,pipe_fitting fitting,0,929
+1292,Mechanic,Singh Builders,5640052427,Gujarat,engine_repair vehicle_repair wiring,2,923
+1293,Cook,Ansari Warehousing,5109324808,Gujarat,cleaning kitchen_help,2,720
+1294,Tailor,Kumar Agro,5654145868,Maharashtra,cutting stitching,7,876
+1295,Warehouse Helper,Jha Motors,5320163287,Delhi,cleaning packing loading,6,427
+1296,Mason,Jha Securities,5273545494,Delhi,plastering masonry tile_work,3,878
+1297,Electrician,Singh Builders,5640052427,Gujarat,maintenance repair,0,1006
+1298,Cleaner,Ansari Agro,5166587603,Gujarat,cleaning washing waste_handling,2,568
+1299,Electrician,Mishra Tailors,5369957773,West Bengal,maintenance fitting,7,567
+1300,Warehouse Helper,Meena Enterprises,5746488771,Delhi,stock_handling cleaning packing,4,461
+1301,Domestic Helper,Prasad Agro,5465787133,Uttar Pradesh,cleaning cooking,0,735
+1302,Security Guard,Pandey Services,5814893252,Delhi,reporting night_duty,6,858
+1303,Security Guard,Meena Tailors,5687234309,Delhi,reporting security night_duty,5,765
+1304,Cleaner,Khan Contractors,5719374529,Uttar Pradesh,sweeping waste_handling,6,410
+1305,Tailor,Pandey Agro,5136783777,Delhi,cutting stitching,0,516
+1306,Construction Worker,Thakur Hotel,5999386774,Gujarat,painting loading plastering,0,767
+1307,Delivery Rider,Mandal Warehousing,5498941343,Maharashtra,driving loading delivery,3,583
+1308,Cleaner,Meena Tailors,5687234309,Delhi,washing cleaning,2,323
+1309,Cleaner,Meena Enterprises,5746488771,Delhi,cleaning waste_handling,8,527
+1310,Warehouse Helper,Pandey Agro,5136783777,Delhi,packing cleaning,4,598
+1311,Warehouse Helper,Yadav Industries,5164752553,Rajasthan,cleaning loading stock_handling,4,637
+1312,Domestic Helper,Rathore Constructions,5699016272,Delhi,cooking washing child_care,8,564
+1313,Cook,Sharma Constructions,5947775204,West Bengal,cooking cleaning,0,647
+1314,Farm Worker,Ali Motors,5537556464,Uttar Pradesh,loading sowing irrigation,5,699
+1315,Tailor,Sharma Builders,5615594078,Uttar Pradesh,stitching alteration embroidery,0,571
+1316,Cleaner,Das Tailors,5823662994,Gujarat,cleaning sweeping,6,568
+1317,Security Guard,Meena Contractors,5639821465,Rajasthan,monitoring reporting,4,883
+1318,Tailor,Shah Securities,5030564139,Maharashtra,stitching alteration,3,853
+1319,Domestic Helper,Yadav Tailors,5363495788,Maharashtra,child_care cleaning cooking,2,780
+1320,Painter,Shah Enterprises,5845146270,Rajasthan,wall_putty polishing plastering,5,807
+1321,Painter,Gupta Constructions,5679740344,West Bengal,wall_putty plastering painting,8,484
+1322,Cook,Verma Constructions,5037917693,Gujarat,kitchen_help cooking cleaning,8,1065
+1323,Electrician,Thakur Home Services,5277434873,Rajasthan,fitting repair,7,1261
+1324,Painter,Shah Enterprises,5845146270,Rajasthan,painting polishing plastering,5,554
+1325,Mason,Das Constructions,5967054668,Bihar,loading plastering,5,691
+1326,Driver,Mandal Securities,5009788208,Uttar Pradesh,vehicle_repair loading driving,6,1106
+1327,Painter,Saini Motors,5532871012,Haryana,wall_putty painting plastering,2,802
+1328,Delivery Rider,Singh Builders,5640052427,Gujarat,driving navigation delivery,0,659
+1329,Carpenter,Yadav Tailors,5363495788,Maharashtra,polishing furniture woodwork,4,625
+1330,Security Guard,Rathore Builders,5699854353,Rajasthan,night_duty monitoring,8,565
+1331,Mechanic,Saini Industries,5149190586,Maharashtra,wiring maintenance,3,920
+1332,Carpenter,Shah Enterprises,5845146270,Rajasthan,furniture woodwork,6,442
+1333,Welder,Thakur Home Services,5277434873,Rajasthan,welding fabrication cutting,8,660
+1334,Domestic Helper,Shah Securities,5030564139,Maharashtra,cleaning washing,4,796
+1335,Farm Worker,Khan Contractors,5719374529,Uttar Pradesh,irrigation harvesting loading,8,731
+1336,Domestic Helper,Kumar Agro,5654145868,Maharashtra,child_care cooking,1,559
+1337,Cook,Mandal Contractors,5449353487,Rajasthan,cooking washing kitchen_help,3,659
+1338,Mechanic,Gupta Hotel,5773602606,Rajasthan,engine_repair maintenance vehicle_repair,5,469
+1339,Plumber,Pandey Agro,5136783777,Delhi,repair fitting pipe_fitting,3,980
+1340,Domestic Helper,Gupta Hotel,5773602606,Rajasthan,washing child_care cleaning,1,489
+1341,Carpenter,Mishra Traders,5913341232,Uttar Pradesh,furniture polishing,5,1168
+1342,Tailor,Singh Motors,5513338726,Haryana,cutting embroidery stitching,6,629
+1343,Mechanic,Mandal Contractors,5449353487,Rajasthan,wiring vehicle_repair engine_repair,4,551
+1344,Electrician,Shah Enterprises,5845146270,Rajasthan,maintenance repair,2,849
+1345,Mason,Shah Hotel,5916697848,Delhi,loading plastering,1,752
+1346,Driver,Gupta Hotel,5773602606,Rajasthan,navigation loading driving,0,999
+1347,Painter,Meena Contractors,5639821465,Rajasthan,plastering polishing wall_putty,4,549
+1348,Construction Worker,Jha Constructions,5805310033,Delhi,plastering masonry loading,4,1029
+1349,Tailor,Gupta Enterprises,5607337543,Bihar,embroidery alteration,5,590
+1350,Driver,Sharma Builders,5615594078,Uttar Pradesh,driving navigation loading,8,663
+1351,Warehouse Helper,Gupta Builders,5913619399,Delhi,packing stock_handling,4,440
+1352,Warehouse Helper,Prasad Warehousing,5672423884,Gujarat,packing stock_handling,3,706
+1353,Farm Worker,Chauhan Logistics,5516808760,Bihar,sowing irrigation,8,744
+1354,Cleaner,Mandal Warehousing,5498941343,Maharashtra,washing cleaning sweeping,5,690
+1355,Construction Worker,Mandal Contractors,5449353487,Rajasthan,plastering painting masonry,3,992
+1356,Painter,Sharma Builders,5615594078,Uttar Pradesh,wall_putty plastering,8,815
+1357,Security Guard,Tiwari Enterprises,5043321819,Gujarat,security night_duty monitoring,1,928
+1358,Warehouse Helper,Sharma Constructions,5947775204,West Bengal,cleaning loading stock_handling,8,489
+1359,Cook,Yadav Tailors,5363495788,Maharashtra,kitchen_help washing cooking,3,1006
+1360,Electrician,Thakur Constructions,5112805982,Gujarat,fitting repair maintenance,0,1488
+1361,Driver,Mandal Warehousing,5498941343,Maharashtra,driving navigation loading,7,435
+1362,Tailor,Rathore Logistics,5013990490,Haryana,cutting embroidery,3,618
+1363,Domestic Helper,Singh Constructions,5133890838,Gujarat,cleaning washing cooking,5,627
+1364,Tailor,Saini Motors,5532871012,Haryana,alteration stitching embroidery,0,764
+1365,Carpenter,Khan Warehousing,5631165667,Delhi,woodwork fitting,8,459
+1366,Domestic Helper,Khan Warehousing,5631165667,Delhi,cooking cleaning child_care,1,495
+1367,Warehouse Helper,Rathore Logistics,5013990490,Haryana,cleaning loading,6,698
+1368,Farm Worker,Sharma Home Services,5127484677,Bihar,sowing harvesting,1,448
+1369,Farm Worker,Ali Motors,5537556464,Uttar Pradesh,loading sowing irrigation,5,507
+1370,Domestic Helper,Yadav Tailors,5363495788,Maharashtra,child_care cooking,8,745
+1371,Security Guard,Rawat Hotel,5159514846,Maharashtra,night_duty monitoring security,8,669
+1372,Driver,Yadav Warehousing,5182278248,Gujarat,vehicle_repair navigation loading,3,960
+1373,Delivery Rider,Pandey Fabrication,5977034824,West Bengal,navigation delivery,0,1109
+1374,Security Guard,Rathore Logistics,5013990490,Haryana,monitoring night_duty security,8,908
+1375,Mechanic,Meena Contractors,5639821465,Rajasthan,vehicle_repair engine_repair maintenance,4,1192
+1376,Painter,Das Warehousing,5190229413,Uttar Pradesh,wall_putty painting polishing,8,427
+1377,Welder,Rathore Logistics,5013990490,Haryana,welding fitting,0,579
+1378,Warehouse Helper,Shah Hotel,5916697848,Delhi,stock_handling loading,7,419
+1379,Tailor,Meena Enterprises,5746488771,Delhi,stitching embroidery,1,324
+1380,Electrician,Mandal Warehousing,5498941343,Maharashtra,fitting maintenance,7,733
+1381,Mason,Patel Securities,5574443135,Uttar Pradesh,plastering tile_work,8,1287
+1382,Cleaner,Pandey Services,5814893252,Delhi,cleaning sweeping washing,1,541
+1383,Warehouse Helper,Kumar Enterprises,5429401965,Maharashtra,packing loading,0,483
+1384,Farm Worker,Meena Builders,5434558122,Bihar,irrigation harvesting loading,3,784
+1385,Farm Worker,Mandal Warehousing,5498941343,Maharashtra,loading irrigation harvesting,1,378
+1386,Painter,Prasad Warehousing,5672423884,Gujarat,wall_putty polishing,5,506
+1387,Security Guard,Khan Home Services,5940265423,Maharashtra,reporting monitoring security,3,552
+1388,Tailor,Mandal Contractors,5449353487,Rajasthan,alteration stitching embroidery,8,1081
+1389,Welder,Yadav Securities,5067165726,Haryana,welding fitting cutting,0,879
+1390,Driver,Ansari Warehousing,5109324808,Gujarat,vehicle_repair navigation,5,1102
+1391,Welder,Ansari Builders,5928327648,Bihar,fitting fabrication cutting,7,1080
+1392,Security Guard,Gupta Hotel,5773602606,Rajasthan,night_duty monitoring,4,426
+1393,Warehouse Helper,Rathore Logistics,5013990490,Haryana,cleaning stock_handling packing,8,554
+1394,Mason,Prasad Agro,5465787133,Uttar Pradesh,loading tile_work,8,871
+1395,Tailor,Gupta Builders,5913619399,Delhi,stitching alteration embroidery,1,814
+1396,Domestic Helper,Saini Motors,5532871012,Haryana,child_care cleaning,1,577
+1397,Delivery Rider,Mandal Securities,5009788208,Uttar Pradesh,navigation driving delivery,3,1151
+1398,Tailor,Khan Warehousing,5631165667,Delhi,alteration cutting,7,713
+1399,Delivery Rider,Mandal Services,5148951343,Bihar,navigation driving,1,1135
+1400,Warehouse Helper,Jha Motors,5320163287,Delhi,cleaning stock_handling,7,473
+1401,Construction Worker,Kumar Tailors,5499727875,Maharashtra,loading plastering painting,7,1042
+1402,Carpenter,Rathore Contractors,5322602563,Rajasthan,polishing fitting,1,895
+1403,Plumber,Mandal Services,5148951343,Bihar,repair pipe_fitting,4,828
+1404,Welder,Patel Enterprises,5693406088,Bihar,fitting welding cutting,4,549
+1405,Domestic Helper,Sharma Home Services,5127484677,Bihar,child_care cooking washing,3,551
+1406,Delivery Rider,Rawat Hotel,5159514846,Maharashtra,delivery loading,7,641
+1407,Farm Worker,Tiwari Enterprises,5043321819,Gujarat,sowing loading irrigation,3,389
+1408,Plumber,Singh Builders,5640052427,Gujarat,repair pipe_fitting maintenance,3,596
+1409,Construction Worker,Rathore Securities,5701543039,Uttar Pradesh,masonry painting loading,2,794
+1410,Painter,Sharma Builders,5615594078,Uttar Pradesh,plastering wall_putty painting,3,816
+1411,Welder,Tiwari Enterprises,5043321819,Gujarat,fitting welding fabrication,5,1174
+1412,Cleaner,Mandal Securities,5009788208,Uttar Pradesh,cleaning waste_handling,1,258
+1413,Cleaner,Mandal Securities,5009788208,Uttar Pradesh,sweeping cleaning washing,2,405
+1414,Plumber,Ali Motors,5537556464,Uttar Pradesh,fitting repair,7,940
+1415,Plumber,Ali Motors,5537556464,Uttar Pradesh,repair fitting maintenance,3,1258
+1416,Tailor,Saini Industries,5149190586,Maharashtra,stitching cutting embroidery,1,846
+1417,Plumber,Rathore Logistics,5013990490,Haryana,pipe_fitting repair maintenance,0,1059
+1418,Mason,Rathore Constructions,5699016272,Delhi,plastering tile_work,2,653
+1419,Cleaner,Gupta Builders,5913619399,Delhi,washing waste_handling,1,690
+1420,Welder,Singh Motors,5513338726,Haryana,fabrication cutting,4,1188
+1421,Security Guard,Mandal Securities,5009788208,Uttar Pradesh,security monitoring night_duty,3,460
+1422,Warehouse Helper,Rathore Builders,5699854353,Rajasthan,cleaning stock_handling,2,671
+1423,Warehouse Helper,Meena Tailors,5687234309,Delhi,loading stock_handling packing,5,322
+1424,Farm Worker,Prasad Warehousing,5672423884,Gujarat,loading harvesting,8,322
+1425,Cook,Yadav Industries,5164752553,Rajasthan,cooking washing,7,597
+1426,Driver,Mandal Warehousing,5498941343,Maharashtra,navigation vehicle_repair driving,6,1161
+1427,Security Guard,Das Tailors,5823662994,Gujarat,night_duty reporting security,5,340
+1428,Welder,Saini Motors,5532871012,Haryana,fabrication cutting,6,836
+1429,Mason,Kushwaha Services,5419049663,Uttar Pradesh,masonry tile_work,2,973
+1430,Warehouse Helper,Singh Builders,5640052427,Gujarat,cleaning stock_handling loading,0,665
+1431,Mechanic,Mandal Services,5148951343,Bihar,maintenance wiring vehicle_repair,3,1277
+1432,Domestic Helper,Mishra Tailors,5369957773,West Bengal,child_care cleaning,6,317
+1433,Painter,Chauhan Enterprises,5256746807,Uttar Pradesh,wall_putty plastering,1,1107
+1434,Electrician,Mishra Tailors,5369957773,West Bengal,repair maintenance wiring,6,865
+1435,Electrician,Gupta Builders,5913619399,Delhi,wiring maintenance repair,5,607
+1436,Cook,Mandal Contractors,5449353487,Rajasthan,cleaning kitchen_help cooking,2,535
+1437,Welder,Mandal Securities,5009788208,Uttar Pradesh,welding fitting,4,984
+1438,Delivery Rider,Ali Motors,5537556464,Uttar Pradesh,delivery loading driving,6,835
+1439,Construction Worker,Ali Agro,5618324210,Haryana,painting masonry loading,5,568
+1440,Domestic Helper,Thakur Tailors,5980841241,Uttar Pradesh,cooking cleaning washing,5,517
+1441,Delivery Rider,Shah Hotel,5916697848,Delhi,navigation driving loading,5,1191
+1442,Painter,Rathore Securities,5701543039,Uttar Pradesh,wall_putty polishing plastering,7,839
+1443,Plumber,Saini Industries,5149190586,Maharashtra,pipe_fitting repair fitting,1,1238
+1444,Construction Worker,Khan Home Services,5940265423,Maharashtra,plastering masonry,1,1112
+1445,Farm Worker,Das Contractors,5475107991,Uttar Pradesh,loading harvesting sowing,3,837
+1446,Cleaner,Meena Enterprises,5746488771,Delhi,cleaning sweeping,4,601
+1447,Warehouse Helper,Ansari Warehousing,5109324808,Gujarat,stock_handling packing,5,466
+1448,Delivery Rider,Das Constructions,5967054668,Bihar,delivery navigation loading,0,997
+1449,Driver,Jha Constructions,5805310033,Delhi,navigation vehicle_repair,0,663
+1450,Electrician,Ansari Agro,5166587603,Gujarat,wiring maintenance repair,3,692
+1451,Welder,Meena Builders,5434558122,Bihar,fabrication cutting,3,849
+1452,Domestic Helper,Mishra Traders,5913341232,Uttar Pradesh,washing cooking cleaning,3,640
+1453,Driver,Singh Motors,5513338726,Haryana,vehicle_repair navigation,0,875
+1454,Carpenter,Mandal Contractors,5449353487,Rajasthan,polishing fitting furniture,6,1054
+1455,Welder,Thakur Constructions,5112805982,Gujarat,fitting fabrication cutting,1,1294
+1456,Security Guard,Chauhan Logistics,5516808760,Bihar,reporting night_duty monitoring,3,598
+1457,Cook,Mandal Logistics,5987769453,Uttar Pradesh,kitchen_help washing cooking,7,388
+1458,Mechanic,Mandal Securities,5009788208,Uttar Pradesh,vehicle_repair engine_repair maintenance,0,1262
+1459,Delivery Rider,Singh Securities,5183473829,West Bengal,loading driving navigation,1,385
+1460,Security Guard,Mandal Services,5148951343,Bihar,monitoring night_duty security,2,763
+1461,Mason,Thakur Tailors,5980841241,Uttar Pradesh,tile_work masonry plastering,3,1342
+1462,Security Guard,Prasad Agro,5465787133,Uttar Pradesh,security night_duty monitoring,0,326
+1463,Delivery Rider,Sharma Constructions,5947775204,West Bengal,navigation loading,2,364
+1464,Farm Worker,Rathore Securities,5701543039,Uttar Pradesh,sowing harvesting,0,821
+1465,Delivery Rider,Yadav Warehousing,5182278248,Gujarat,driving delivery,8,671
+1466,Domestic Helper,Shah Securities,5030564139,Maharashtra,child_care cooking cleaning,3,614
+1467,Domestic Helper,Das Constructions,5967054668,Bihar,cooking cleaning child_care,4,318
+1468,Delivery Rider,Mishra Tailors,5369957773,West Bengal,navigation driving loading,4,1173
+1469,Construction Worker,Rathore Builders,5699854353,Rajasthan,plastering painting,5,461
+1470,Carpenter,Jha Home Services,5429671756,Maharashtra,fitting furniture polishing,4,1149
+1471,Construction Worker,Patel Enterprises,5693406088,Bihar,plastering loading painting,3,1004
+1472,Electrician,Thakur Home Services,5277434873,Rajasthan,fitting wiring repair,2,882
+1473,Domestic Helper,Ansari Agro,5166587603,Gujarat,child_care cleaning,4,375
+1474,Construction Worker,Pandey Agro,5136783777,Delhi,plastering painting loading,6,474
+1475,Security Guard,Tiwari Enterprises,5043321819,Gujarat,security night_duty,0,428
+1476,Painter,Jha Industries,5467065627,Haryana,wall_putty painting plastering,8,963
+1477,Tailor,Khan Warehousing,5631165667,Delhi,embroidery cutting,8,933
+1478,Domestic Helper,Shah Securities,5030564139,Maharashtra,cooking child_care cleaning,5,623
+1479,Welder,Rathore Builders,5699854353,Rajasthan,cutting fabrication,5,1192
+1480,Farm Worker,Pandey Fabrication,5977034824,West Bengal,sowing irrigation harvesting,0,468
+1481,Welder,Pandey Services,5814893252,Delhi,fitting fabrication,0,693
+1482,Painter,Das Tailors,5823662994,Gujarat,plastering wall_putty,8,767
+1483,Painter,Das Warehousing,5190229413,Uttar Pradesh,painting wall_putty,2,799
+1484,Tailor,Rawat Hotel,5159514846,Maharashtra,cutting embroidery alteration,7,351
+1485,Mason,Kumar Enterprises,5429401965,Maharashtra,tile_work masonry loading,2,1151
+1486,Mechanic,Ansari Agro,5166587603,Gujarat,wiring maintenance,3,831
+1487,Cook,Mandal Securities,5009788208,Uttar Pradesh,washing kitchen_help cooking,1,965
+1488,Electrician,Mandal Contractors,5449353487,Rajasthan,maintenance fitting,4,1465
+1489,Warehouse Helper,Mandal Warehousing,5498941343,Maharashtra,stock_handling loading,8,755
+1490,Cleaner,Ali Agro,5618324210,Haryana,washing cleaning waste_handling,8,273
+1491,Warehouse Helper,Sharma Builders,5615594078,Uttar Pradesh,stock_handling cleaning packing,3,503
+1492,Warehouse Helper,Shah Enterprises,5845146270,Rajasthan,packing cleaning stock_handling,3,489
+1493,Mechanic,Shah Hotel,5916697848,Delhi,maintenance vehicle_repair,2,700
+1494,Plumber,Thakur Industries,5172788957,Gujarat,fitting maintenance pipe_fitting,5,995
+1495,Painter,Thakur Agro,5842513542,West Bengal,polishing painting,6,788
+1496,Mechanic,Thakur Hotel,5999386774,Gujarat,vehicle_repair maintenance,8,555
+1497,Tailor,Kumar Enterprises,5429401965,Maharashtra,cutting embroidery,5,667
+1498,Cleaner,Sharma Home Services,5127484677,Bihar,cleaning washing,3,623
+1499,Domestic Helper,Yadav Tailors,5363495788,Maharashtra,cleaning washing child_care,2,825
+1500,Mechanic,Kumar Tailors,5499727875,Maharashtra,maintenance wiring,6,718
